@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>京都市情報館 | 手続き・くらし・防災・観光・事業者の方</title>
+<meta name="description" content="京都市の公式情報ポータル。手続き・暮らし・防災・子育て・観光など市民生活に必要な情報をまとめています。">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;900&family=BIZ+UDGothic:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style2.css?v=5">
+
+</head>
+
+<body>
+
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="header-top">
+    <div class="container header-top-inner">
+
+      <a class="site-brand" href="/" aria-label="京都市情報館トップページ">
+        <img src="assets/icons/logo01.png" width="32" height="32" alt="">
+        <span class="brand-text">
+          <span class="brand-ja">京都市情報館</span>
+          <span class="brand-en">— Kyoto City Portal</span>
+        </span>
+      </a>
+
+      <a href="/emergency/" class="emergency-inline">
+        <span>⚠</span>
+        防災・緊急情報
+      </a>
+
+      <form class="site-search" role="search" action="/search/" method="get">
+        <label class="visually-hidden" for="q">サイト内検索</label>
+        <input id="q" name="q" type="search"
+          placeholder="手続き・くらしなど、何でも検索"
+          autocomplete="off">
+        <button type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <span>検索</span>
+        </button>
+      </form>
+      <a href="/languages/" class="lang-inline">
+  Languages
+</a>
+  </div>
+
+  <nav class="global-nav" aria-label="主要メニュー">
+    <div class="container">
+      <ul class="global-nav-list">
+        <li><a href="/services/">手続き・くらし</a></li>
+        <li><a href="/news/">お知らせ</a></li>
+        <li><a href="https://ja.kyoto.travel/" rel="noopener noreferrer">観光</a></li>
+        
+      </ul>
+    </div>
+  </nav>
+
+  
+
+</header>
+
+
+<main id="main">
+
+  <!-- 特集バナー -->
+  <aside class="feature-band">
+    <div class="container feature-band-inner">
+      <span class="feature-label">Special</span>
+      <p class="feature-title">はじめての一人暮らし</p>
+      <p class="feature-desc">引越し・住民登録・ごみ出し・交通。新生活に必要な手続きをまとめました。</p>
+      <a class="feature-link" href="/first-living/">まとめて見る →</a>
+    </div>
+  </aside>
+
+  <!-- Today + ライフイベント -->
+  <section class="today-life">
+    <div class="container">
+      <div class="today-life-grid">
+
+        <!-- 今日の京都 -->
+        <section class="today-kyoto">
+          <h2 class="section-eyebrow">Today in Kyoto</h2>
+          <ul class="today-list">
+            <li>
+              <span class="today-label">ごみ</span>
+              <span class="today-value">
+                <select id="ward" aria-label="区を選択">
+                  <option>左京区</option>
+                  <option>右京区</option>
+                  <option>北区</option>
+                  <option>中京区</option>
+                  <option>下京区</option>
+                  <option>南区</option>
+                  <option>伏見区</option>
+                  <option>山科区</option>
+                  <option>西京区</option>
+                </select>
+                — 燃えるごみ
+              </span>
+            </li>
+            <li>
+              <span class="today-label">天気</span>
+              <span class="today-value">雨 18℃</span>
+            </li>
+            <li>
+              <span class="today-label">地下鉄</span>
+              <span class="today-value">平常運行</span>
+            </li>
+            <li>
+              <span class="today-label">イベント</span>
+              <span class="today-value">祇園祭まで12日</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ライフイベント -->
+        <section class="life-events">
+          <h2 class="section-eyebrow">Life Events</h2>
+          <ul class="life-cards">
+            <li>
+              <a href="/hikoshi/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_home-move" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M195.05,463.24V316.95c0.02-13.46,10.93-24.36,24.38-24.38l48.76,0c13.46,0.02,24.36,10.93,24.38,24.38
+		c0,13.47,10.92,24.38,24.38,24.38c13.47,0,24.38-10.92,24.38-24.38c-0.02-40.41-32.74-73.13-73.14-73.14h-48.76
+		c-40.41,0.02-73.13,32.74-73.14,73.14v146.29c0,13.47,10.92,24.38,24.38,24.38C184.13,487.62,195.05,476.7,195.05,463.24
+		L195.05,463.24z"/>
+	<path d="M414.48,268.19h48.76c9.86,0,18.75-5.94,22.53-15.05c3.77-9.11,1.69-19.6-5.29-26.57L261.05,7.14
+		c-9.52-9.52-24.96-9.52-34.48,0L7.14,226.57c-6.97,6.97-9.06,17.46-5.29,26.57s12.67,15.05,22.53,15.05h24.38v146.29
+		c0.02,40.41,32.74,73.13,73.14,73.14H256c13.47,0,24.38-10.92,24.38-24.38c0-13.47-10.92-24.38-24.38-24.38H121.9
+		c-13.46-0.02-24.36-10.93-24.38-24.38V243.81c0-6.42-2.6-12.7-7.14-17.24c-4.54-4.54-10.82-7.14-17.24-7.14H24.38v24.38
+		l17.24,17.24L243.81,58.86L446,261.05l17.24-17.24v-24.38h-48.76c-13.47,0-24.38,10.92-24.38,24.38S401.01,268.19,414.48,268.19z"
+		/>
+	<path d="M341.33,438.86h146.29c13.47,0,24.38-10.92,24.38-24.38c0-13.47-10.92-24.38-24.38-24.38H341.33
+		c-13.47,0-24.38,10.92-24.38,24.38C316.95,427.94,327.87,438.86,341.33,438.86"/>
+	<path d="M397.24,358.57l55.9,55.9l-55.9,55.9c-9.52,9.52-9.52,24.96,0,34.48c9.52,9.52,24.96,9.52,34.48,0l73.14-73.14
+		c4.54-4.54,7.14-10.82,7.14-17.24c0-6.42-2.6-12.7-7.14-17.24l-73.14-73.14c-9.52-9.52-24.96-9.52-34.48,0
+		C387.71,333.61,387.71,349.05,397.24,358.57L397.24,358.57z"/>
+</g>
+</svg>
+                <span class="card-title">引越しした</span>
+                <span class="card-desc">住民票・水道・ごみ</span>
+              </a>
+            </li>
+            <li>
+              <a href="/marriage/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_heart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g id="XMLID_1_">
+	<path id="XMLID_5_" d="M371.1,19.8c-44.7,0-86.8,20.6-115.1,54.1c-28.3-33.5-70.4-54.1-115.1-54.1C61.9,19.8,0,81.6,0,161.5
+		c0,97.9,86.8,176.1,219.1,297.2l36.9,33.5l36.9-33.5C425.2,337.6,512,259.4,512,161.5C512,81.6,450.1,19.8,371.1,19.8z
+		 M271.5,425.2l-5.2,5.2L256,439l-10.3-9.4l-5.2-5.2c-62.7-56.7-116-105.7-151.2-149.5c-34.4-43-49.8-77.3-49.8-113.4
+		c0-28.3,10.3-54.1,29.2-73s44.7-29.2,72.2-29.2c31.8,0,63.6,14.6,85,40.4l30.1,36.1l30.1-36.1c20.6-24.9,53.3-40.4,85-40.4
+		c27.5,0,53.3,10.3,72.2,29.2c18.9,18.9,29.2,44.7,29.2,73c0,36.1-15.5,70.4-49.8,113.4C387.4,318.7,334.2,367.7,271.5,425.2z"/>
+</g>
+</svg>
+                <span class="card-title">結婚した</span>
+                <span class="card-desc">戸籍・保険</span>
+              </a>
+            </li>
+            <li>
+              <a href="/birth/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-baby-carriage"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M16 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M2 5h2.5l1.632 4.897a6 6 0 0 0 5.693 4.103h2.675a5.5 5.5 0 0 0 0 -11h-.5v6" /><path d="M6 9h14" /><path d="M9 17l1 -3" /><path d="M16 14l1 3" /></svg>
+                <span class="card-title">子どもが生まれた</span>
+                <span class="card-desc">出生届・児童手当</span>
+              </a>
+            </li>
+            <li>
+              <a href="/work/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_money-collect" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M511.7,376.7c-1-2.7-3.9-4-6.5-3.1l0,0l-39.2,14.3V43.5c0-24.1-19.5-43.5-43.5-43.5H89.6C65.5,0,46.1,19.5,46.1,43.5v344.4
+		L6.9,373.7c-0.6-0.2-1.2-0.3-1.7-0.3c-2.8,0-5.1,2.3-5.1,5.1v38.1c0,2.1,1.3,4,3.4,4.8L249,510.8c4.5,1.7,9.5,1.7,14,0l245.6-89.3
+		c2-0.8,3.4-2.7,3.4-4.8v-38.1C512,377.9,511.9,377.3,511.7,376.7z M256,464.3L92.2,404.7V46.1h327.7v358.6L256,464.3z M351.1,128
+		h-34.9c-1.9,0-3.7,1.1-4.5,2.8l-54.2,108h-2.1l-54.2-108c-0.9-1.7-2.6-2.8-4.5-2.8H161c-0.8,0-1.7,0.2-2.4,0.6
+		c-2.5,1.3-3.4,4.5-2,6.9L223,258.2h-36.5c-2.8,0-5.1,2.3-5.1,5.1v17.3c0,2.8,2.3,5.1,5.1,5.1h48.6v25h-48.6c-2.8,0-5.1,2.3-5.1,5.1
+		v17.3c0,2.8,2.3,5.1,5.1,5.1h48.6v40.6c0,2.8,2.3,5.1,5.1,5.1h31.9c2.8,0,5.1-2.3,5.1-5.1v-40.6h48.8c2.8,0,5.1-2.3,5.1-5.1v-17.3
+		c0-2.8-2.3-5.1-5.1-5.1h-48.8v-25h48.8c2.8,0,5.1-2.3,5.1-5.1v-17.3c0-2.8-2.3-5.1-5.1-5.1h-36.9l66.4-122.6
+		c0.4-0.8,0.6-1.6,0.6-2.4C356.2,130.3,353.9,128,351.1,128z"/>
+</g>
+</svg>
+                <span class="card-title">就職した</span>
+                <span class="card-desc">税金・保険</span>
+              </a>
+            </li>
+            <li>
+              <a href="/business/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_business" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M491.1,202c-3.9-9.2-10.4-17-18.5-22.5c-4.1-2.8-8.6-4.9-13.4-6.4s-10-2.3-15.2-2.3H324.4V51.2c0-7-1.4-13.8-4-19.9
+		c-3.9-9.2-10.4-17-18.5-22.5c-4.1-2.8-8.6-4.9-13.4-6.4s-10-2.3-15.2-2.3h-205v17v17.1h204.8c2.4,0,4.6,0.5,6.6,1.3
+		c3,1.3,5.7,3.5,7.5,6.2c0.9,1.4,1.6,2.9,2.1,4.4c0.5,1.6,0.8,3.3,0.8,5.1v426.7H187.8v-51.2c0-9.4-7.6-17.1-17.1-17.1
+		c-9.5,0-17.1,7.6-17.1,17.1v51.2H51.2V51.2c0-2.4,0.5-4.6,1.3-6.6c1.3-3,3.5-5.7,6.2-7.5c1.4-0.9,2.9-1.6,4.4-2.1
+		c1.6-0.5,3.3-0.8,5.1-0.8V17.1V0c-7,0-13.8,1.4-19.9,4c-9.2,3.9-17,10.4-22.5,18.5c-2.8,4.1-4.9,8.6-6.4,13.4
+		c-1.5,4.8-2.3,10-2.3,15.2v443.7c0,4.5,1.8,8.9,5,12.1c3.2,3.2,7.6,5,12.1,5h134c0.8,0.1,1.6,0.2,2.5,0.2c0.8,0,1.7-0.1,2.5-0.2
+		H303c0.8,0,1.5,0,2.3-0.1c0.7,0.1,1.3,0.1,2,0.1H478c4.5,0,8.9-1.8,12.1-5s5-7.6,5-12.1V221.9C495.1,214.9,493.7,208.1,491.1,202z
+		 M460.8,477.8H324.4v-48.6c1.2,8.3,8.3,14.6,16.9,14.6c9.4,0,17.1-7.7,17.1-17.1c0-9.4-7.7-17.1-17.1-17.1
+		c-8.6,0-15.7,6.4-16.9,14.6v-80.4c1.2,8.3,8.3,14.6,16.9,14.6c9.4,0,17.1-7.7,17.1-17.1c0-9.4-7.7-17.1-17.1-17.1
+		c-8.6,0-15.7,6.4-16.9,14.6v-80.3c1.2,8.3,8.3,14.6,16.9,14.6c9.4,0,17.1-7.7,17.1-17.1c0-9.4-7.7-17.1-17.1-17.1
+		c-8.6,0-15.7,6.4-16.9,14.6v-48.7h119.4c2.4,0,4.6,0.5,6.6,1.3c3,1.3,5.7,3.5,7.5,6.2c0.9,1.4,1.6,2.9,2.1,4.4
+		c0.5,1.6,0.8,3.3,0.8,5.1V477.8z"/>
+	<path d="M68.5,428.9c1.2,9.3,9.8,15.9,19.1,14.7c7.6-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S67.3,419.6,68.5,428.9z"/>
+	<path d="M68.5,343.6c1.2,9.3,9.8,15.9,19.1,14.7c7.6-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S67.3,334.3,68.5,343.6z"/>
+	<path d="M68.5,258.2c1.2,9.3,9.8,15.9,19.1,14.7c7.6-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S67.3,248.9,68.5,258.2z"/>
+	<path d="M68.5,172.9c1.2,9.3,9.8,15.9,19.1,14.7c7.6-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S67.3,163.6,68.5,172.9z"/>
+	<path d="M87.6,102.3c7.6-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7s-15.9,9.8-14.7,19.1
+		C69.7,96.9,78.3,103.5,87.6,102.3z"/>
+	<path d="M153.8,343.6c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S152.6,334.3,153.8,343.6z"/>
+	<path d="M153.8,258.2c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S152.6,248.9,153.8,258.2z"/>
+	<path d="M153.8,172.9c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		S152.6,163.6,153.8,172.9z"/>
+	<path d="M172.9,102.3c7.7-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7s-15.9,9.8-14.7,19.1
+		C155,96.9,163.6,103.5,172.9,102.3z"/>
+	<path d="M239.1,428.9c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		C244.5,411,237.9,419.6,239.1,428.9z"/>
+	<path d="M239.1,343.6c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		C244.5,325.7,237.9,334.3,239.1,343.6z"/>
+	<path d="M239.1,258.2c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4c-1.2-9.3-9.8-15.9-19.1-14.7
+		C244.5,240.3,237.9,248.9,239.1,258.2z"/>
+	<ellipse transform="matrix(0.7071 -0.7071 0.7071 0.7071 -45.7082 231.0337)" cx="256" cy="170.7" rx="17" ry="17.1"/>
+	<path d="M253.8,68.5c-9.3,1.2-15.9,9.8-14.7,19.1c1.2,9.3,9.8,15.9,19.1,14.7c7.7-1,13.7-7.1,14.7-14.7c0.2-1.4,0.2-2.9,0-4.4
+		C271.7,73.9,263.1,67.3,253.8,68.5z"/>
+	<circle cx="409.6" cy="426.7" r="17.1"/>
+	<circle cx="409.6" cy="341.3" r="17.1"/>
+	<circle cx="409.6" cy="256" r="17.1"/>
+</g>
+</svg>
+                <span class="card-title">お店を開く</span>
+                <span class="card-desc">開業届・許可</span>
+              </a>
+            </li>
+            <li>
+              <a href="/foreign/">
+                <svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_plane" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M329.25,512l-4.46-0.31c-8.45-1.19-15.93-5.6-21.07-12.41c-5.14-6.83-7.34-15.25-6.14-23.7l7.72-55.01l-31.29,10.52
+		c-4.97,1.69-10.15,2.52-15.38,2.52c-13.65,0-26.7-5.85-35.79-16.06l-50.9-57c-2.9-3.26-5.07-6.99-6.47-11.13
+		c-2.73-8.1-2.12-16.77,1.69-24.42c3.8-7.65,10.37-13.35,18.46-16.08l37.67-12.64l5.09-0.83c4.27,0,8.26,1.66,11.28,4.67
+		l18.37,18.26l26.75-9l-14.02-13.95c-3.49-3.5-6.16-7.79-7.72-12.44c-2.73-8.09-2.16-16.77,1.65-24.44
+		c3.79-7.69,10.34-13.39,18.42-16.15l28.56-9.57c3.27-1.11,6.69-1.67,10.15-1.67c6.55,0,12.82,1.94,18.17,5.63l52.71,36.28
+		l44.39-14.92l1.04-0.39c5.72-1.92,11.71-2.93,17.79-2.93c24.06,0,45.41,15.32,53.12,38.08c9.87,29.27-5.89,61.12-35.13,70.99
+		l-45.99,15.49l-39.83,102.46c-3.41,8.87-10.57,15.73-19.64,18.75l-28.98,9.75C336.16,511.42,332.73,512,329.25,512z M324.73,381.15
+		c3.71,0,7.33,1.3,10.22,3.69c4.31,3.56,6.39,9,5.63,14.55l-11.31,80.64l29.03-9.75l42.53-109.48c1.73-4.44,5.31-7.85,9.81-9.36
+		l53.07-17.85c12.52-4.23,19.28-17.88,15.06-30.44c-3.31-9.77-12.47-16.32-22.79-16.32c-2.3,0-4.6,0.34-6.84,1.01l-0.69,0.25
+		l-189.55,63.74l-5.1,0.82c-4.26,0-8.27-1.64-11.28-4.65l-18.36-18.26l-28.31,9.51l50.91,57.02c3.05,3.41,7.38,5.37,11.95,5.37
+		l5.14-0.85l55.81-18.77L324.73,381.15z M293.33,272.68l25.36,25.25l36.12-12.13l-32.96-22.67L293.33,272.68z"/>
+	<path d="M128.12,398.59c-2.3,0-4.54-0.49-6.66-1.45C70.97,374,32.5,332.57,13.16,280.51c-19.37-52.09-17.28-108.57,5.86-159.08
+		c23.14-50.5,64.56-88.96,116.63-108.32C159.1,4.42,183.5,0,208.21,0c29.88,0,58.99,6.39,86.53,19.01
+		c20.46,9.38,39.32,22.16,56.03,37.98l2.88,2.73c39.67,39.04,62.41,93.07,62.41,148.33c0,8.83-7.17,16-16,16c-8.82,0-16-7.17-16-16
+		c0-40.12-13.76-78.79-38.94-110.13l-20.8,41.45c-1.9,3.79-2.2,8.12-0.85,12.2L335.29,187c2.79,8.36-1.75,17.45-10.11,20.24
+		l-5.06,0.83c-6.88,0-12.99-4.4-15.16-10.94l-11.83-35.43c-4.05-12.16-3.13-25.17,2.6-36.63l25.79-51.4
+		c-12.27-10.41-25.75-19.01-40.11-25.58c-23.12-10.6-47.67-15.98-72.97-15.98c-31.22,0-61.45,8.12-88.29,23.65l84.15,31.87
+		c22.12,8.3,34.81,31.16,30.16,54.37l-6.7,33.37c-3.6,18.08-17.52,32.65-35.41,37.13l-36.41,9.09l-21.48,53.92
+		c-6.04,15.1-16.38,27.86-29.89,36.88l-24.23,16.63c15.49,16.42,33.77,29.55,54.45,39.01c3.88,1.77,6.85,4.97,8.34,8.96
+		c1.5,4.01,1.32,8.36-0.45,12.25C140.07,394.93,134.35,398.59,128.12,398.59z M89.31,78.3C71.84,94.21,58,113.2,48.12,134.76
+		C23.1,189.37,27.98,253.4,60.57,303.8l26.07-17.9c8.26-5.52,14.49-13.17,18.11-22.23l24.51-61.51c1.9-4.78,6.02-8.36,10.99-9.6
+		l44.35-11.09c5.97-1.49,10.59-6.35,11.79-12.39l6.7-33.38c1.56-7.74-2.69-15.35-10.07-18.13L89.31,78.3z"/>
+</g>
+</svg>
+                <span class="card-title">外国から来た</span>
+                <span class="card-desc">在留・住民登録</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- サービス一覧 -->
+  <section class="city-services">
+    <div class="container">
+      <h2 class="section-eyebrow">Services</h2>
+      <ul class="service-cards">
+        <li><a href="/moving/"><svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_home-move" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M195.05,463.24V316.95c0.02-13.46,10.93-24.36,24.38-24.38l48.76,0c13.46,0.02,24.36,10.93,24.38,24.38
+		c0,13.47,10.92,24.38,24.38,24.38c13.47,0,24.38-10.92,24.38-24.38c-0.02-40.41-32.74-73.13-73.14-73.14h-48.76
+		c-40.41,0.02-73.13,32.74-73.14,73.14v146.29c0,13.47,10.92,24.38,24.38,24.38C184.13,487.62,195.05,476.7,195.05,463.24
+		L195.05,463.24z"/>
+	<path d="M414.48,268.19h48.76c9.86,0,18.75-5.94,22.53-15.05c3.77-9.11,1.69-19.6-5.29-26.57L261.05,7.14
+		c-9.52-9.52-24.96-9.52-34.48,0L7.14,226.57c-6.97,6.97-9.06,17.46-5.29,26.57s12.67,15.05,22.53,15.05h24.38v146.29
+		c0.02,40.41,32.74,73.13,73.14,73.14H256c13.47,0,24.38-10.92,24.38-24.38c0-13.47-10.92-24.38-24.38-24.38H121.9
+		c-13.46-0.02-24.36-10.93-24.38-24.38V243.81c0-6.42-2.6-12.7-7.14-17.24c-4.54-4.54-10.82-7.14-17.24-7.14H24.38v24.38
+		l17.24,17.24L243.81,58.86L446,261.05l17.24-17.24v-24.38h-48.76c-13.47,0-24.38,10.92-24.38,24.38S401.01,268.19,414.48,268.19z"
+		/>
+	<path d="M341.33,438.86h146.29c13.47,0,24.38-10.92,24.38-24.38c0-13.47-10.92-24.38-24.38-24.38H341.33
+		c-13.47,0-24.38,10.92-24.38,24.38C316.95,427.94,327.87,438.86,341.33,438.86"/>
+	<path d="M397.24,358.57l55.9,55.9l-55.9,55.9c-9.52,9.52-9.52,24.96,0,34.48c9.52,9.52,24.96,9.52,34.48,0l73.14-73.14
+		c4.54-4.54,7.14-10.82,7.14-17.24c0-6.42-2.6-12.7-7.14-17.24l-73.14-73.14c-9.52-9.52-24.96-9.52-34.48,0
+		C387.71,333.61,387.71,349.05,397.24,358.57L397.24,358.57z"/>
+</g>
+</svg><span class="card-title">引越し</span><span class="card-desc">住民票・転入届</span></a></li>
+        <li><a href="/childcare/"><svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-baby-carriage"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M16 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M2 5h2.5l1.632 4.897a6 6 0 0 0 5.693 4.103h2.675a5.5 5.5 0 0 0 0 -11h-.5v6" /><path d="M6 9h14" /><path d="M9 17l1 -3" /><path d="M16 14l1 3" /></svg><span class="card-title">子育て</span><span class="card-desc">保育・手当</span></a></li>
+        <li><a href="/tax/"><svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-receipt-yen"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2" /><path d="M9 11h6" /><path d="M9 14h6" /><path d="M9 7l3 4.5" /><path d="M15 7l-3 4.5v4.5" /></svg><span class="card-title">税金</span><span class="card-desc">市税・納付</span></a></li>
+        <li><a href="/welfare/"><svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-wheelchair"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" /><path d="M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M19 17a3 3 0 0 0 -3 -3h-3.4" /><path d="M3 3h1a2 2 0 0 1 2 2v6" /><path d="M6 8h11" /><path d="M15 8v6" /></svg><span class="card-title">福祉</span><span class="card-desc">支援制度</span></a></li>
+        <li><a href="/health/"><svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-stethoscope"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1" /><path d="M8 15a6 6 0 1 0 12 0v-3" /><path d="M11 3v2" /><path d="M6 3v2" /><path d="M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></svg><span class="card-title">医療</span><span class="card-desc">健診・医療</span></a></li>
+        <li><a href="/garbage/"><svg class="card-svg" aria-hidden="true" focusable="false" version="1.1" id="svg_trash" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M457.2,73.1H347.3V45.7v-0.2v-0.1c0-6.2-1.3-12.3-3.6-17.7c-3.5-8.2-9.3-15.1-16.5-20c-3.6-2.4-7.7-4.4-11.9-5.7
+		c-4.3-1.3-8.9-2-13.5-2h-0.1h-0.1h-91.3h-0.2H210c-6.2,0-12.3,1.3-17.7,3.6c-8.2,3.5-15.1,9.3-20,16.5c-2.4,3.6-4.4,7.7-5.7,11.9
+		c-1.3,4.3-2,8.9-2,13.5v0.1v27.5H54.9c-10.1,0-18.3,8.2-18.3,18.3c0,10.1,8.2,18.3,18.3,18.3h19.4L96,458.3l0,0
+		c0.4,7.3,2,14.4,4.8,20.7c4.2,9.7,11,18,19.7,23.9c4.3,2.9,9.2,5.2,14.3,6.8c5.1,1.5,10.5,2.3,16,2.3h210.3
+		c7.4,0,14.6-1.4,21.1-4.1c9.8-4.1,18.1-11,23.9-19.7s9.2-19,9.9-29.9l21.8-348.6h19.4c10.1,0,18.3-8.2,18.3-18.3
+		C475.5,81.3,467.3,73.1,457.2,73.1z M201.1,45.7v-0.1c0-1.3,0.3-2.4,0.7-3.5c0.7-1.6,1.8-3,3.3-4c0.7-0.5,1.5-0.9,2.3-1.1
+		c0.8-0.3,1.7-0.4,2.7-0.4h0.1h91.4h0.1c1.3,0,2.4,0.3,3.5,0.7c1.6,0.7,3,1.8,4,3.3c0.5,0.7,0.9,1.5,1.1,2.3
+		c0.3,0.8,0.4,1.7,0.4,2.7v0.1v27.4H201.1V45.7z M379.5,456c-0.2,3.3-0.9,6.1-2,8.5c-1.6,3.6-3.8,6.2-6.5,8
+		c-1.3,0.9-2.8,1.6-4.4,2.1c-1.6,0.5-3.4,0.8-5.5,0.8H150.9c-2.7,0-5-0.5-7-1.3c-3.1-1.3-5.6-3.4-7.6-6.3c-2-2.9-3.4-6.8-3.6-11.6
+		V456l-21.8-346.3h290.3L379.5,456z"/>
+	<path d="M256,146.3c-10.1,0-18.3,8.2-18.3,18.3v256c0,10.1,8.2,18.3,18.3,18.3c10.1,0,18.3-8.2,18.3-18.3v-256
+		C274.3,154.5,266.1,146.3,256,146.3z"/>
+	<path d="M173,146.3c-10,0.4-17.9,8.8-17.6,18.9l9.1,256c0.4,10.1,8.8,18,18.9,17.6c10.1-0.4,18-8.8,17.6-18.9l-9.1-256
+		C191.5,153.8,183.1,145.9,173,146.3z"/>
+	<path d="M320,163.9l-9.1,256c-0.4,10.1,7.5,18.6,17.6,18.9c10.1,0.4,18.6-7.5,18.9-17.6l9.1-256c0.4-10.1-7.5-18.6-17.6-18.9
+		C328.8,145.9,320.4,153.8,320,163.9z"/>
+</g>
+</svg><span class="card-title">ごみ・環境</span><span class="card-desc">収集日・分別</span></a></li>
+        <li><a href="/transport/"><svg class="card-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-bus"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M16 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M4 17h-2v-11a1 1 0 0 1 1 -1h14a5 7 0 0 1 5 7v5h-2m-4 0h-8" /><path d="M16 5l1.5 7l4.5 0" /><path d="M2 10l15 0" /><path d="M7 5l0 5" /><path d="M12 5l0 5" /></svg><span class="card-title">交通</span><span class="card-desc">バス・地下鉄</span></a></li>
+        <li><a href="/disaster/"><svg class="card-svg danger" aria-hidden="true" focusable="false" version="1.1" id="svg_alert" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+	<path d="M510.1,449.7L510.1,449.7l-0.8-1.5c-0.4-0.8-0.8-1.6-1.3-2.3l-232.7-403c-3.8-6.8-11-11.5-19.3-11.5
+		c-9.1,0-16.9,5.5-20.3,13.3l0,0L4.8,444.5l0.2,0.1c-3.1,3.8-5.1,8.6-5.1,13.9c0,12.2,9.9,22.2,22.2,22.2h467.7
+		c12.2,0,22.2-9.9,22.2-22.2C512,455.4,511.3,452.4,510.1,449.7z M256.2,438.8c-17.7,0-32.1-13.9-32.1-31.7
+		c0-17.7,14.4-32.1,32.1-32.1c17.3,0,31.7,14.3,31.7,32.1C287.9,424.9,273.5,438.8,256.2,438.8z M287.9,158.8v174.7h0l0,0.1
+		c0,7.2-5.9,12.9-12.9,12.9l-0.1,0v0h-37.6c-7.2,0-13.1-5.7-13.1-12.9l0-0.1h0V159.3l0-0.5c0-6.9,5.3-12.3,11.9-12.8v-0.1h38.8v0
+		c7.1,0,12.8,5.5,13,12.6h0L287.9,158.8L287.9,158.8L287.9,158.8z"/>
+</g>
+</svg><span class="card-title">防災</span><span class="card-desc">避難情報</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- お知らせ -->
+<section class="info-row">
+  <div class="container">
+    <h2 class="section-eyebrow">News & Important</h2>
+    <ul class="news-list">
+      <li>
+        <a class="news-item" href="/news/123">
+          <time datetime="2026-02-17" class="item-date">2026.02.17</time>
+          <span class="news-tag important">重要</span>
+          <span>【注意喚起】京都市長を名乗ったSNSなりすましアカウントにご注意ください</span>
+        </a>
+      </li>
+      <li>
+        <a class="news-item" href="/news/124">
+          <time datetime="2026-02-16" class="item-date">02.16</time>
+          <span>ホワイトハッカー募集</span>
+        </a>
+      </li>
+      <li>
+        <a class="news-item" href="/news/125">
+          <time datetime="2026-02-15" class="item-date">02.15</time>
+          <span>来年度新市バス運行時間更新</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section><ul class="news-cards">
+  <li>
+    <a href="/news/101" class="news-card">
+      <div class="news-thumb"><img src="assets/gikai_news.png" alt="市長定例記者会見"></div>
+      <span class="news-card-tag">動画</span>
+      <h3 class="news-card-title">発掘されたスターゲイトについての市長メッセージ</h3>
+      <time class="news-card-date">2026.03.10</time>
+    </a>
+  </li>
+  <li>
+    <a href="/news/102" class="news-card">
+      <div class="news-thumb"><img src="assets/spring_traffic_imfo.png"></div>
+      <span class="news-card-tag">お知らせ</span>
+      <h3 class="news-card-title">春の交通規制のおしらせ</h3>
+      <time class="news-card-date">2026.03.08</time>
+    </a>
+  </li>
+  <li>
+    <a href="/news/103" class="news-card">
+      <div class="news-thumb"><img src="assets/infra_construction.png"></div>
+      <span class="news-card-tag">工事</span>
+      <h3 class="news-card-title">市内の工事・インフラ情報</h3>
+      <time class="news-card-date">2026.03.05</time>
+    </a>
+  </li>
+  <li>
+    <a href="/news/104" class="news-card">
+      <div class="news-thumb"><img src="assets/spring_drill.png"></div>
+      <span class="news-card-tag">特集</span>
+      <h3 class="news-card-title">春の防災訓練</h3>
+      <time class="news-card-date">2026.03.01</time>
+    </a>
+  </li>
+</ul>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <p class="footer-brand">京都市情報館</p>
+      <address class="footer-address">
+        <a href="https://maps.google.com/?q=京都市役所"
+           target="_blank" rel="noopener noreferrer">
+          〒604-8571 京都市中京区寺町通御池上る上本能寺前町488番地
+        </a>
+        <span>TEL: <a href="tel:0752223111">075-222-3111</a></span>
+        <span>法人番号：2000020261009</span>
+      </address>
+    </div>
+    <div class="footer-bottom">
+      <nav aria-label="フッターナビ">
+        <ul class="footer-nav">
+          <li><a href="/about/">市役所案内</a></li>
+          <li><a href="/business/">事業者の方へ</a></li>
+          <li><a href="/infos/">報道発表資料</a></li>
+          <li><a href="/accessibility/">アクセシビリティ</a></li>
+          <li><a href="/privacy/">プライバシー</a></li>
+        </ul>
+      </nav>
+      <small class="footer-copy">© 2026 Kyoto City</small>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

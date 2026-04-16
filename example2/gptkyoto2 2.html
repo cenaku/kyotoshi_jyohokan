@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;900&family=BIZ+UDGothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+  <title>京都市情報館</title>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+
+    <div class="header-top">
+      <div class="container header-top-inner">
+
+        <a class="site-brand" href="/" aria-label="京都市情報館 トップページ">
+          <img src="assets/icons/logo01.png" width="32" height="32" alt="京都市ロゴ">
+          <span class="brand-text">
+            <span class="brand-ja">京都市情報館</span>
+            <span class="brand-en" aria-hidden="true">— Kyoto City Portal</span>
+          </span>
+        </a>
+
+        <form class="site-search" role="search" action="/search/" method="get">
+          <label class="visually-hidden" for="q">サイト内検索</label>
+          <input id="q" name="q" type="search" placeholder="手続き・くらし・観光など、何でも検索" autocomplete="off">
+          <button type="submit" aria-label="検索">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <span>検索</span>
+          </button>
+        </form>
+
+      </div>
+    </div>
+
+    <nav class="global-nav" aria-label="主要メニュー">
+      <div class="container">
+        <ul>
+          <li><a href="/services/">手続き・くらし</a></li>
+          <li><a href="/news/">お知らせ</a></li>
+          <li><a href="https://kyoto-tourism.example/" rel="noopener noreferrer">観光</a></li>
+          <li><a href="/emergency/" class="nav-emergency">防災・緊急情報</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  </header>
+
+  <main id="main">
+
+    <!-- ヒーロー -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <h1 id="hero-title" class="hero-title">市民の生活を、<em>支える。</em></h1>
+        <p class="hero-desc">千年の都に暮らす人々のために。<br>手続き・相談・くらしの情報を、ここから。</p>
+      </div>
+    </section>
+
+    <!-- 特集枠：はじめて一人暮らし -->
+    <aside class="feature-band" aria-label="特集：はじめて一人暮らし">
+      <div class="container feature-band-inner">
+        <span class="feature-label">Special</span>
+        <p class="feature-title">はじめて一人暮らし</p>
+        <p class="feature-desc">引越し・住民登録・ごみ出し・交通。新生活に必要な手続きをまとめました。</p>
+        <a class="feature-link" href="/first-living/">まとめて見る →</a>
+      </div>
+    </aside>
+
+    <!-- ライフステージ -->
+    <section class="quick-actions" aria-labelledby="lifestage-title">
+      <div class="container">
+        <h2 id="lifestage-title" class="section-eyebrow">Life Stage</h2>
+        <ul class="service-list">
+          <li>
+            <a class="service-item" href="/services/moving/">
+              <span class="service-num">01</span>
+              <span class="service-name">引越し・住民登録</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="service-item" href="/services/childcare/">
+              <span class="service-num">02</span>
+              <span class="service-name">子育て・教育</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="service-item" href="/services/tax/">
+              <span class="service-num">03</span>
+              <span class="service-name">税・国保・年金</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="service-item" href="/services/welfare/">
+              <span class="service-num">04</span>
+              <span class="service-name">福祉・支援</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 常設 -->
+    <section class="always-actions" aria-labelledby="always-title">
+      <div class="container">
+        <h2 id="always-title" class="section-eyebrow">Always</h2>
+        <ul class="service-list">
+          <li>
+            <a class="service-item" href="/services/health/">
+              <span class="service-num">—</span>
+              <span class="service-name">医療</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="service-item" href="/services/garbage/">
+              <span class="service-num">—</span>
+              <span class="service-name">ごみ・環境</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="service-item" href="/services/transport/">
+              <span class="service-num">—</span>
+              <span class="service-name">交通</span>
+              <svg class="service-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- お知らせ・新着 -->
+    <section class="info-row" aria-labelledby="info-title">
+      <h2 id="info-title" class="visually-hidden">お知らせ</h2>
+      <div class="container info-grid">
+
+        <section aria-labelledby="alerts-title">
+          <h3 id="alerts-title" class="section-eyebrow">Important</h3>
+          <ul class="alerts-list">
+            <li>
+              <article class="alert-item">
+                <time datetime="2026-02-17" class="item-date">2026.02.17</time>
+                <h4><a href="/news/123">【重要】○○のお知らせ</a></h4>
+              </article>
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="news-title">
+          <h3 id="news-title" class="section-eyebrow">News</h3>
+          <ul class="news-list">
+            <li>
+              <a class="news-item" href="/news/124">
+                <time datetime="2026-02-16" class="item-date">02.16</time>
+                <span>○○募集</span>
+              </a>
+            </li>
+            <li>
+              <a class="news-item" href="/news/125">
+                <time datetime="2026-02-15" class="item-date">02.15</time>
+                <span>○○更新</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">京都市情報館</p>
+      <nav aria-label="フッターメニュー">
+        <ul class="footer-nav">
+          <li><a href="/about/">市役所案内</a></li>
+          <li><a href="/business/">事業者の方へ</a></li>
+          <li><a href="/accessibility/">アクセシビリティ</a></li>
+          <li><a href="/privacy/">プライバシー</a></li>
+        </ul>
+      </nav>
+      <small class="footer-copy">&copy; 2026 Kyoto City</small>
+    </div>
+  </footer>
+
+</body>
+</html>

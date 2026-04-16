@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>総合実習 企画書 — 京都市情報館</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --kyoto:     #9448a0; /* ← 更新 */
+      --kyoto-dark:#722e80; /* ← 更新 */
+      --bg:        #b5bedd;
+      --white:     #fffff6;
+      --black:     #0d0d0d;
+      --gray-400:  #b8b2aa;
+      --gray-600:  #6e6760;
+
+      /* 8pxグリッド spacing tokens */
+      --sp-4:  4px;
+      --sp-8:  8px;
+      --sp-16: 16px;
+      --sp-24: 24px;
+      --sp-32: 32px;
+      --sp-40: 40px;
+      --sp-48: 48px;
+      --sp-64: 64px;
+    }
+
+    .reveal {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: var(--black);
+    }
+    .reveal .slides { text-align: left; }
+    .reveal .slides > section {
+      padding: var(--sp-48) var(--sp-64);
+      box-sizing: border-box;
+      height: 100%;
+    }
+
+    .eyebrow {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--kyoto);
+      display: block;
+      margin-bottom: var(--sp-24);
+    }
+
+    ul.three-grid,
+    ul.light-grid,
+    ul.analysis-grid,
+    ul.sitemap {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ============================================================
+       スライド1：表紙 + 概要
+    ============================================================ */
+    .slide-cover {
+      background: var(--bg);
+      display: grid !important;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-64);
+      align-items: center;
+    }
+
+    .cover-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 300;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: rgba(238,235,242,.6);
+      margin-bottom: var(--sp-24);
+    }
+    .slide-cover header h1 {
+      font-size: 56px;
+      line-height: 64px;
+      font-weight: 700;
+      color: #eeebf2;
+      margin: 0 0 var(--sp-8);
+    }
+    .cover-en {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 300;
+      color: rgba(238,235,242,.5);
+      margin-bottom: var(--sp-48);
+    }
+    .cover-meta {
+      font-size: 24px;
+      line-height: 40px;
+      color: rgba(238,235,242,.7);
+      border-top: 1px solid rgba(238,235,242,.2);
+      padding-top: var(--sp-24);
+    }
+    .cover-right {
+      border-left: 1px solid rgba(238,235,242,.2);
+      padding-left: var(--sp-64);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-32);
+    }
+    .cover-right .eyebrow { color: var(--kyoto); margin-bottom: 0; }
+    .cover-right dl { display: flex; flex-direction: column; }
+    .cover-right dt { margin: 0; }
+    .cover-right dd { margin: var(--sp-4) 0 0; }
+    .cover-right dd + dt { margin-top: var(--sp-32); }
+    .stat-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 300;
+      color: rgba(238,235,242,.6);
+    }
+    .stat-value {
+      font-size: 32px;
+      line-height: 40px;
+      font-weight: 700;
+      color: #eeebf2;
+    }
+
+    /* ============================================================
+       スライド2：ターゲット + 目的 + コンセプト
+    ============================================================ */
+    .slide-dark { background: var(--bg); }
+    .slide-dark .eyebrow { color: var(--kyoto); }
+
+    ul.three-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--sp-24);
+      height: calc(100% - 80px);
+    }
+    .dark-card {
+      background: rgba(255,255,255,.5);
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 16px;
+      padding: var(--sp-24);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-16);
+    }
+    .dark-card-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--kyoto);
+      display: block;
+    }
+    .dark-card p {
+      font-size: 24px;
+      line-height: 40px;
+      color: var(--gray-600);
+      margin: 0;
+    }
+    .dark-card strong { color: var(--black); }
+    .accent-line {
+      border-left: 3px solid var(--kyoto);
+      padding-left: var(--sp-16);
+    }
+    .muted { color: rgba(0,0,0,.35) !important; }
+
+    /* ============================================================
+       スライド3：コンテンツ + ファイル管理 + サイトマップ
+    ============================================================ */
+    .slide-default { background: var(--white); }
+    .slide-default .eyebrow { color: var(--kyoto); }
+
+    ul.light-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--sp-24);
+      height: calc(100% - 80px);
+    }
+    .light-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-8);
+    }
+    .col-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--kyoto);
+      margin-bottom: var(--sp-8);
+      display: block;
+    }
+    .light-card {
+      background: var(--bg);
+      border-radius: 16px;
+      padding: var(--sp-16) var(--sp-24);
+      flex: 1;
+    }
+    .light-card h3 {
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      color: var(--black);
+      margin: 0 0 var(--sp-4);
+    }
+    .light-card p {
+      font-size: 24px;
+      line-height: 32px;
+      color: var(--gray-600);
+      margin: 0;
+    }
+
+    pre.file-tree {
+      font-family: 'Outfit', monospace;
+      font-size: 24px;
+      line-height: 40px;
+      color: var(--gray-600);
+      background: var(--bg);
+      border-radius: 16px;
+      padding: var(--sp-16) var(--sp-24);
+      flex: 2;
+      white-space: pre;
+      margin: 0;
+      overflow: hidden;
+    }
+    pre.file-tree .dir  { color: var(--kyoto); font-weight: 700; }
+    pre.file-tree .file { color: var(--black); }
+    pre.file-tree .cm   { color: var(--gray-400); }
+
+    nav ul.sitemap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-8);
+    }
+    .sitemap-item {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-8);
+      padding: var(--sp-8) var(--sp-16);
+      background: var(--bg);
+      border-radius: 8px;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 600;
+    }
+    .sitemap-item.child {
+      margin-left: var(--sp-32);
+      background: white;
+      border: 1px solid #ddd;
+      font-weight: 400;
+    }
+    .sitemap-badge {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      padding: var(--sp-4) var(--sp-8);
+      border-radius: 4px;
+      background: var(--kyoto);
+      color: white;
+      margin-left: auto;
+      white-space: nowrap;
+    }
+    .sitemap-badge.ext { background: var(--gray-400); }
+
+    /* ============================================================
+       スライド6：まとめ
+    ============================================================ */
+    .slide-accent { background: var(--kyoto); }
+    .slide-accent .eyebrow { color: rgba(255,255,255,.5); }
+    .slide-accent h2 {
+      font-size: 56px;
+      line-height: 72px;
+      font-weight: 700;
+      color: white;
+      margin: 0 0 var(--sp-32);
+    }
+    .slide-accent p {
+      font-size: 24px;
+      line-height: 40px;
+      color: rgba(255,255,255,.8);
+    }
+    hr.divider {
+      width: 40px;
+      height: 4px;
+      background: rgba(255,255,255,.4);
+      margin: var(--sp-32) 0;
+      border: none;
+    }
+
+    /* ============================================================
+       スライド3.5：カラーパレット
+    ============================================================ */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: var(--sp-32);
+      height: calc(100% - 64px);
+    }
+    .palette-group { display: flex; flex-direction: column; gap: var(--sp-8); }
+    .palette-group-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gray-400);
+    }
+    .palette-row {
+      display: flex;
+      gap: var(--sp-8);
+      align-items: flex-end;
+    }
+    .palette-swatch-lg {
+      flex: 1;
+      height: 56px;
+      border-radius: 10px;
+      display: flex;
+      align-items: flex-end;
+      padding: 6px 10px;
+    }
+    .palette-swatch-sm {
+      flex: 1;
+      height: 40px;
+      border-radius: 8px;
+    }
+    .swatch-hex {
+      font-family: 'Outfit', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,255,255,.8);
+    }
+    .palette-meta {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .palette-var {
+      font-family: 'Outfit', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--black);
+      display: block;
+    }
+    .palette-role {
+      font-size: 10px;
+      color: var(--gray-400);
+      display: block;
+    }
+
+    /* ============================================================
+       3C / STP
+    ============================================================ */
+    .slide-3c  { background: var(--bg); }
+    .slide-stp { background: var(--white); }
+    .slide-3c .eyebrow  { color: var(--kyoto); }
+    .slide-stp .eyebrow { color: var(--kyoto); }
+
+    ul.analysis-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--sp-24);
+      height: calc(100% - 80px);
+    }
+    .analysis-card {
+      border-radius: 16px;
+      padding: var(--sp-32);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-16);
+      position: relative;
+      overflow: hidden;
+    }
+    .card-customer  { background: var(--white); border: 2px solid var(--kyoto); }
+    .card-competitor{ background: var(--kyoto); }
+    .card-company   { background: var(--bg); border: 2px solid var(--gray-400); }
+    .card-seg { background: var(--bg); border: 2px solid var(--gray-400); }
+    .card-tar { background: var(--kyoto); }
+    .card-pos { background: var(--white); border: 2px solid var(--kyoto); }
+
+    .analysis-card-en {
+      font-family: 'Outfit', sans-serif;
+      font-size: 56px;
+      line-height: 56px;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      opacity: .08;
+      position: absolute;
+      bottom: var(--sp-16);
+      right: var(--sp-24);
+    }
+    .analysis-card-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      display: block;
+    }
+    .analysis-card-title {
+      font-size: 32px;
+      line-height: 40px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .analysis-card-body {
+      font-size: 24px;
+      line-height: 40px;
+      margin: 0;
+    }
+    .on-white .analysis-card-label { color: var(--kyoto); }
+    .on-white .analysis-card-title { color: var(--black); }
+    .on-white .analysis-card-body  { color: var(--gray-600); }
+    .on-white .analysis-card-en    { color: var(--black); }
+    .on-kyoto .analysis-card-label { color: rgba(255,255,255,.6); }
+    .on-kyoto .analysis-card-title { color: var(--white); }
+    .on-kyoto .analysis-card-body  { color: rgba(255,255,255,.85); }
+    .on-kyoto .analysis-card-en    { color: var(--white); }
+    .on-black .analysis-card-label { color: var(--kyoto); }
+    .on-black .analysis-card-title { color: var(--black); }
+    .on-black .analysis-card-body  { color: var(--gray-600); }
+    .on-black .analysis-card-en    { color: var(--black); }
+
+    .stp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-32);
+      height: calc(100% - 80px);
+    }
+    article.stp-left {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-16);
+    }
+    article.stp-left .analysis-card { flex: 1; }
+    .stp-right {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-8);
+      margin: 0;
+    }
+    .stp-right svg { flex: 1; width: 100%; }
+    .slide-stp .analysis-card .analysis-card-body {
+      font-size: 18px;
+      line-height: 28px;
+    }
+
+    .reveal .progress { color: var(--kyoto); }
+    .reveal .slide-number { display: none; }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- スライド1：表紙 + 概要 -->
+    <section class="slide-cover">
+      <header>
+        <p class="cover-label">総合実習 企画書</p>
+        <h1>京都市情報館</h1>
+        <p class="cover-en">Kyoto City Portal</p>
+        <p class="cover-meta">
+          出席番号：　04氏名： 森口 元晴<br>
+          制作期間：2026年
+        </p>
+      </header>
+      <aside class="cover-right">
+        <p class="eyebrow">01 — Overview</p>
+        <dl>
+          <dt class="stat-label">タイトル</dt>
+          <dd class="stat-value">京都市情報館</dd>
+          <dt class="stat-label">ページ数</dt>
+          <dd class="stat-value">2ページ</dd>
+          <dt class="stat-label">クライアント</dt>
+          <dd class="stat-value">京都市</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- スライド2：ターゲット + 目的 + コンセプト -->
+    <section class="slide-dark">
+      <p class="eyebrow">02 — Target / Purpose / Concept</p>
+      <ul class="three-grid">
+        <li class="dark-card">
+          <b class="dark-card-label">Target</b>
+          <p>30〜40代、忙しい市民 <br>自分のパソコンを開いてみる時間がない層</p>
+          <p>スマートフォン中心</p>
+          <p class="accent-line">迷路サイトにイライラ。<br><strong>用事があるのに情報にたどり着けない。</strong></p>
+        </li>
+        <li class="dark-card">
+          <b class="dark-card-label">Purpose</b>
+          <p>情報が分散しがちな行政サイトの課題を解決し、忙しい市民が<strong>必要な手続きに迷わずたどり着ける</strong>ポータルを制作する。</p>
+        </li>
+        <li class="dark-card">
+          <b class="dark-card-label">Concept</b>
+          <p><strong>市民が主役。</strong>用事を済ませてすぐ閉じられる。</p>
+          <p class="accent-line">余白と直線を基調としたミニマルデザイン。<strong>8pxグリッドシステム</strong>準拠。<br>すべての余白・サイズを8の倍数に統一することで、デバイス間のズレをなくし、視覚的なリズムを生む。</p>
+          <p class="muted">参考：e-Estonia<br>競合：渋谷区</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- スライド3：コンテンツ + ファイル管理 + サイトマップ -->
+    <section class="slide-default">
+      <p class="eyebrow">03 — Contents / Files / Sitemap</p>
+      <ul class="light-grid">
+        <li class="light-col">
+          <b class="col-label">Contents</b>
+          <article class="light-card">
+            <h3>ライフイベント起点</h3>
+            <p>「引越した」など生活の言葉で分類</p>
+          </article>
+          <article class="light-card">
+            <h3>サービス一覧</h3>
+            <p>税金・福祉・医療・ごみ・交通</p>
+          </article>
+          <article class="light-card">
+            <h3>Today in Kyoto</h3>
+            <p>ごみ・天気・交通をウィジェット表示</p>
+          </article>
+          <article class="light-card">
+            <h3>お知らせ・特集</h3>
+            <p>観光は外部リンクのみ（フッター）</p>
+          </article>
+        </li>
+        <li class="light-col">
+          <b class="col-label">Files</b>
+          <pre class="file-tree"><span class="dir">/（ルート）</span>
+├── <span class="file">index.html</span>
+├── <span class="file">style2.css</span> <span class="cm">← 共通</span>
+├── <span class="dir">assets/</span>
+│　└── <span class="dir">icons/</span>
+└── <span class="dir">hikoshi/</span>
+　　├── <span class="file">index.html</span>
+　　└── <span class="file">hikoshi.css</span></pre>
+          <article class="light-card">
+            <p>英小文字・ハイフン区切り<br>CSS は共通＋個別に分離</p>
+          </article>
+        </li>
+        <li class="light-col">
+          <b class="col-label">Sitemap</b>
+          <nav>
+            <ul class="sitemap">
+              <li class="sitemap-item">🏠 トップページ<span class="sitemap-badge">制作中</span></li>
+              <li class="sitemap-item child">📄 引越した<span class="sitemap-badge">制作中</span></li>
+              <li class="sitemap-item child">🔗 結婚・出産・就職…<span class="sitemap-badge ext">リンクのみ</span></li>
+              <li class="sitemap-item child">🔗 観光（ja.kyoto.travel）<span class="sitemap-badge ext">外部</span></li>
+            </ul>
+          </nav>
+        </li>
+      </ul>
+    </section>
+
+    <!-- スライド3.5：カラーパレット -->
+    <section class="slide-default">
+      <p class="eyebrow">03.5 — Color Palette</p>
+      <div class="palette-grid">
+
+        <div class="palette-group">
+          <span class="palette-group-label">Brand</span>
+          <div class="palette-row">
+            <div class="palette-swatch-lg" style="background:var(--kyoto)"><span class="swatch-hex">#9448a0</span></div>
+            <div class="palette-swatch-lg" style="background:var(--kyoto-dark)"><span class="swatch-hex">#722e80</span></div>
+          </div>
+          <div class="palette-row">
+            <div class="palette-meta"><span class="palette-var">--kyoto</span><span class="palette-role">アクセント・ブランド主色</span></div>
+            <div class="palette-meta"><span class="palette-var">--kyoto-dark</span><span class="palette-role">hover・border深</span></div>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <span class="palette-group-label">Base</span>
+          <div class="palette-row">
+            <div class="palette-swatch-lg" style="background:var(--bg)"><span class="swatch-hex">#b5bedd</span></div>
+            <div class="palette-swatch-lg" style="background:var(--white);border:1px solid #dcd6cc"><span class="swatch-hex" style="color:#b8b2aa">#fffff6</span></div>
+            <div class="palette-swatch-lg" style="background:var(--black)"><span class="swatch-hex">#0d0d0d</span></div>
+          </div>
+          <div class="palette-row">
+            <div class="palette-meta"><span class="palette-var">--bg</span><span class="palette-role">ページ地色</span></div>
+            <div class="palette-meta"><span class="palette-var">--white</span><span class="palette-role">カード・白地</span></div>
+            <div class="palette-meta"><span class="palette-var">--black</span><span class="palette-role">テキスト</span></div>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <span class="palette-group-label">Gray Scale</span>
+          <div class="palette-row">
+            <div class="palette-swatch-sm" style="background:#f0ede7;border:1px solid #dcd6cc"></div>
+            <div class="palette-swatch-sm" style="background:#e8e4dc;border:1px solid #dcd6cc"></div>
+            <div class="palette-swatch-sm" style="background:#b8b2aa"></div>
+            <div class="palette-swatch-sm" style="background:#6e6760"></div>
+            <div class="palette-swatch-sm" style="background:#2e2a27"></div>
+          </div>
+          <div class="palette-row">
+            <div class="palette-meta"><span class="palette-var">--gray-100</span></div>
+            <div class="palette-meta"><span class="palette-var">--gray-200</span></div>
+            <div class="palette-meta"><span class="palette-var">--gray-400</span></div>
+            <div class="palette-meta"><span class="palette-var">--gray-600</span></div>
+            <div class="palette-meta"><span class="palette-var">--gray-800</span></div>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <span class="palette-group-label">Functional</span>
+          <div class="palette-row">
+            <div class="palette-swatch-lg" style="background:#dcd6cc"><span class="swatch-hex" style="color:#6e6760">#dcd6cc</span></div>
+            <div class="palette-swatch-lg" style="background:#c0392b"><span class="swatch-hex">#c0392b</span></div>
+            <div class="palette-swatch-lg" style="background:#3d8080"><span class="swatch-hex">#3d8080</span></div>
+          </div>
+          <div class="palette-row">
+            <div class="palette-meta"><span class="palette-var">--line</span><span class="palette-role">罫線・border</span></div>
+            <div class="palette-meta"><span class="palette-var">--danger</span><span class="palette-role">防災・重要</span></div>
+            <div class="palette-meta"><span class="palette-var">（未変数化）</span><span class="palette-role">eyebrow文字色</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- スライド4：3C分析 -->
+    <section class="slide-3c">
+      <p class="eyebrow">04 — 3C Analysis</p>
+      <ul class="analysis-grid">
+        <li class="analysis-card card-customer on-white">
+          <b class="analysis-card-label">Customer</b>
+          <p class="analysis-card-title">市場・顧客</p>
+          <p class="analysis-card-body">30〜40代の忙しい市民。ライフイベント（引越・結婚・出産・就職）をきっかけに行政サービスを利用。スマートフォンで随時アクセスし、素早く用事を済ませたい。</p>
+          <span class="analysis-card-en">C1</span>
+        </li>
+        <li class="analysis-card card-competitor on-kyoto">
+          <b class="analysis-card-label">Competitor</b>
+          <p class="analysis-card-title">競合</p>
+          <p class="analysis-card-body">渋谷区公式サイト。国内自治体でもトップクラスのUX・デザイン品質。市民目線の情報設計を実現しており、直接的なベンチマーク対象。</p>
+          <span class="analysis-card-en">C2</span>
+        </li>
+        <li class="analysis-card card-company on-black">
+          <b class="analysis-card-label">Company</b>
+          <p class="analysis-card-title">自社（京都市）</p>
+          <p class="analysis-card-body">観光都市として知名度は高いが、公式サイトは縦割り行政の弊害で情報が分散・複雑化。市民の使い勝手が著しく悪い状態。</p>
+          <span class="analysis-card-en">C3</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- スライド5：STP分析 -->
+    <section class="slide-stp">
+      <p class="eyebrow">05 — STP Analysis</p>
+      <article class="stp-grid">
+        <article class="stp-left">
+          <article class="analysis-card card-seg on-black">
+            <b class="analysis-card-label">Segmentation</b>
+            <p class="analysis-card-title">セグメント</p>
+            <p class="analysis-card-body">年齢・ライフステージ別。引越・結婚・出産・就職などのライフイベントを軸に分類。デバイス軸（スマホ中心）でさらに絞り込む。</p>
+            <span class="analysis-card-en">S</span>
+          </article>
+          <article class="analysis-card card-tar on-kyoto">
+            <b class="analysis-card-label">Targeting</b>
+            <p class="analysis-card-title">ターゲット</p>
+            <p class="analysis-card-body">30〜40代、仕事・育児で忙しいスマホユーザー。手続きに時間をかけたくない層。</p>
+            <span class="analysis-card-en">T</span>
+          </article>
+        </article>
+        <figure class="stp-right">
+          <b class="analysis-card-label" style="color: var(--kyoto);">Positioning Map</b>
+          <svg viewBox="0 0 500 420" xmlns="http://www.w3.org/2000/svg">
+            <rect width="500" height="420" fill="#f5f3ef" rx="16"/>
+            <rect x="50" y="30"  width="200" height="180" fill="#e8e4dc" rx="4" opacity=".5"/>
+            <rect x="250" y="30" width="200" height="180" fill="#f0ede7" rx="4" opacity=".5"/>
+            <rect x="50" y="210" width="200" height="180" fill="#e8e4dc" rx="4" opacity=".5"/>
+            <rect x="250" y="210" width="200" height="180" fill="rgba(148,72,160,.08)" rx="4"/>
+            <line x1="250" y1="20"  x2="250" y2="400" stroke="#b8b2aa" stroke-width="1.5" stroke-dasharray="4,4"/>
+            <line x1="40"  y1="210" x2="460" y2="210" stroke="#b8b2aa" stroke-width="1.5" stroke-dasharray="4,4"/>
+            <text x="254" y="18"  font-family="Outfit" font-size="13" fill="#6e6760" text-anchor="start">探しやすい</text>
+            <text x="254" y="410" font-family="Outfit" font-size="13" fill="#6e6760" text-anchor="start">探しにくい</text>
+            <text x="44"  y="207" font-family="Outfit" font-size="13" fill="#6e6760" text-anchor="start">行政・観光混在</text>
+            <text x="456" y="207" font-family="Outfit" font-size="13" fill="#6e6760" text-anchor="end">市民専用</text>
+            <circle cx="130" cy="330" r="20" fill="#b8b2aa"/>
+            <text x="130" y="362" font-family="Noto Sans JP" font-size="12" fill="#6e6760" text-anchor="middle">京都市（現行）</text>
+            <circle cx="200" cy="80" r="20" fill="#6e6760"/>
+            <text x="200" y="112" font-family="Noto Sans JP" font-size="12" fill="#6e6760" text-anchor="middle">渋谷区</text>
+            <circle cx="380" cy="60" r="20" fill="#2a6060"/>
+            <text x="380" y="92" font-family="Noto Sans JP" font-size="12" fill="#2a6060" text-anchor="middle">e-Estonia</text>
+            <!-- ↓ ここも #9d5b8b → #9448a0 に更新 -->
+            <circle cx="380" cy="90" r="24" fill="#9448a0" opacity=".2"/>
+            <circle cx="380" cy="90" r="16" fill="#9448a0"/>
+            <text x="380" y="122" font-family="Noto Sans JP" font-size="13" font-weight="700" fill="#9448a0" text-anchor="middle">京都市情報館</text>
+          </svg>
+        </figure>
+      </article>
+    </section>
+
+    <!-- スライド6：まとめ -->
+    <section class="slide-accent">
+      <p class="eyebrow">06 — Summary</p>
+      <h2>用事を済ませて、<br>早く閉じられるサイト。</h2>
+      <hr class="divider">
+      <p>縦割り行政の弊害で複雑化した既存サイトの対極として、<br>市民の生活動線に寄り添ったミニマルな行政ポータルを目指した。</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    transition: 'fade',
+    transitionSpeed: 'fast',
+    controls: true,
+    progress: true,
+    center: false,
+    width: 1280,
+    height: 720,
+  });
+</script>
+</body>
+</html>

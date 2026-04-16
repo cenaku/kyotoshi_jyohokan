@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>引越した — 京都市情報館</title>
+  <link rel="stylesheet" href="../style2.css">
+  <link rel="stylesheet" href="hikoshi.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top-inner">
+
+        <a class="site-brand" href="/" aria-label="京都市情報館トップページ">
+          <img src="../assets/icons/logo01.png" width="32" height="32" alt="">
+          <span class="brand-text">
+            <span class="brand-ja">京都市情報館</span>
+            <span class="brand-en">— Kyoto City Portal</span>
+          </span>
+        </a>
+
+        <a href="/emergency/" class="emergency-inline">
+          <span>⚠</span>
+          防災・緊急情報
+        </a>
+
+        <form class="site-search" role="search" action="/search/" method="get">
+          <label class="visually-hidden" for="q">サイト内検索</label>
+          <input id="q" name="q" type="search"
+            placeholder="手続き・くらしなど、何でも検索"
+            autocomplete="off">
+          <button type="submit">
+            <svg width="18" height="18" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <span>検索</span>
+          </button>
+        </form>
+
+        <a href="/languages/" class="lang-inline">Languages</a>
+
+      </div>
+    </div>
+
+    <nav class="global-nav" aria-label="主要メニュー">
+      <div class="container">
+        <ul class="global-nav-list">
+          <li><a href="/services/">手続き・くらし</a></li>
+          <li><a href="/news/">お知らせ</a></li>
+          <li><a href="https://ja.kyoto.travel/" rel="noopener noreferrer">観光</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main>
+    <div class="container">
+
+      <!-- パンくず -->
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="/">トップ</a></li>
+          <li>引越した</li>
+        </ol>
+      </nav>
+
+      <!-- ページヘッダー -->
+      <section class="page-header">
+        <h1 class="page-title">引越した</h1>
+        <p class="page-lead">住民票の手続きから、ごみ・水道・保険まで。必要なことをまとめました。</p>
+      </section>
+
+      <!-- 必要な手続き -->
+      <section class="procedures-section">
+        <p class="section-eyebrow">必要な手続き</p>
+        <ul class="procedure-grid" role="list">
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--required">必須</span>
+                <h2 class="procedure-title">住民票・転入届</h2>
+                <p class="procedure-note">引越し後14日以内</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>本人確認書類・印鑑</dd>
+                  <dt>期限</dt>
+                  <dd>引越し後14日以内</dd>
+                </dl>
+                <a href="/apply/juminhy/" class="card-apply-btn">オンライン申請 →</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--required">必須</span>
+                <h2 class="procedure-title">国民健康保険</h2>
+                <p class="procedure-note">転入後14日以内</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>マイナンバーカード</dd>
+                  <dt>期限</dt>
+                  <dd>転入後14日以内</dd>
+                </dl>
+                <a href="/apply/kokuho/" class="card-apply-btn">オンライン申請 →</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--optional">任意</span>
+                <h2 class="procedure-title">ごみの出し方</h2>
+                <p class="procedure-note">地区によって曜日が異なる</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>なし</dd>
+                  <dt>確認方法</dt>
+                  <dd>郵便番号で検索</dd>
+                </dl>
+                <a href="/services/garbage/" class="card-apply-btn">地区を確認する →</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--required">必須</span>
+                <h2 class="procedure-title">水道の開栓</h2>
+                <p class="procedure-note">入居日の前日までに申込</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>引越し先の住所</dd>
+                  <dt>期限</dt>
+                  <dd>入居日の前日まで</dd>
+                </dl>
+                <a href="/apply/suido/" class="card-apply-btn">オンライン申請 →</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--optional">任意</span>
+                <h2 class="procedure-title">マイナンバーカード</h2>
+                <p class="procedure-note">住所変更が必要な場合</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>カード・本人確認書類</dd>
+                  <dt>期限</dt>
+                  <dd>転入後すみやかに</dd>
+                </dl>
+                <a href="/apply/mynumber/" class="card-apply-btn">オンライン申請 →</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="procedure-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <span class="badge badge--optional">任意</span>
+                <h2 class="procedure-title">子どもの転校</h2>
+                <p class="procedure-note">学齢期のお子さんがいる場合</p>
+              </div>
+              <div class="card-back">
+                <dl class="card-back-info">
+                  <dt>必要なもの</dt>
+                  <dd>在学証明書</dd>
+                  <dt>期限</dt>
+                  <dd>転入届後すみやかに</dd>
+                </dl>
+                <a href="/apply/school/" class="card-apply-btn">オンライン申請 →</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- 状況で絞り込む -->
+      <section class="filter-section">
+        <p class="section-eyebrow">状況で絞り込む</p>
+        <div class="filter-buttons">
+          <button class="filter-btn filter-btn--active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="single">一人で引越し</button>
+          <button class="filter-btn" data-filter="family">家族と引越し</button>
+          <button class="filter-btn" data-filter="foreign">外国籍の方</button>
+        </div>
+      </section>
+
+      <!-- 関連ライフイベント -->
+      <section class="related-section">
+        <p class="section-eyebrow">関連するライフイベント</p>
+        <ul class="related-grid" role="list">
+          <li>
+            <a href="/kekkon/" class="related-card">
+              <span class="related-title">結婚した</span>
+              <span class="related-sub">戸籍・保険</span>
+            </a>
+          </li>
+          <li>
+            <a href="/kodomo/" class="related-card">
+              <span class="related-title">子どもが生まれた</span>
+              <span class="related-sub">出生届・児童手当</span>
+            </a>
+          </li>
+          <li>
+            <a href="/shushoku/" class="related-card">
+              <span class="related-title">就職した</span>
+              <span class="related-sub">税金・保険</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <p class="footer-brand">京都市情報館</p>
+        <address class="footer-address">
+          <a href="https://maps.google.com/?q=京都市役所"
+             target="_blank" rel="noopener noreferrer">
+            〒604-8571 京都市中京区寺町通御池上る上本能寺前町488番地
+          </a>
+          <span>TEL: <a href="tel:0752223111">075-222-3111</a></span>
+          <span>法人番号：2000020261009</span>
+        </address>
+      </div>
+      <div class="footer-bottom">
+        <nav aria-label="フッターナビ">
+          <ul class="footer-nav">
+            <li><a href="/about/">市役所案内</a></li>
+            <li><a href="/business/">事業者の方へ</a></li>
+            <li><a href="/infos/">報道発表資料</a></li>
+            <li><a href="/accessibility/">アクセシビリティ</a></li>
+            <li><a href="/privacy/">プライバシー</a></li>
+          </ul>
+        </nav>
+        <small class="footer-copy">© 2026 Kyoto City</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.procedure-card').forEach(card => {
+      card.addEventListener('click', e => {
+        // 申請ボタンのクリックはフリップさせない
+        if (e.target.closest('.card-apply-btn')) return;
+        card.classList.toggle('is-flipped');
+      });
+    });
+  </script>
+</body>
+</html>

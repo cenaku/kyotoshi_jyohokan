@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京都市リデザイン案</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-brand"><a href="/">京都市</a></p>
+
+
+      <form class="site-search" role="search" action="/search/">
+        <label class="visually-hidden" for="q">サイト内検索</label>
+        <input id="q" name="q" type="search" placeholder="検索（例：ごみ、転入、保育園）">
+        
+        <button type="submit">検索</button>
+      </form>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">京都市の手続き・くらし・防災情報</h1>
+        <p>目的別に探せます。必要な情報を最短で。</p>
+      </div>
+    </section>
+
+    <section class="quick-actions" aria-labelledby="actions-title">
+      <div class="container">
+        <h2 id="actions-title">よく使う手続き</h2>
+        <ul class="card-grid">
+          <li><a class="card" href="/services/moving/">引っ越し</a></li>
+          <li><a class="card" href="/services/garbage/">ごみ</a></li>
+          <li><a class="card" href="/services/childcare/">子育て</a></li>
+          <li><a class="card" href="/services/tax/">税</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="alerts" aria-labelledby="alerts-title">
+      <div class="container">
+        <h2 id="alerts-title">重要なお知らせ</h2>
+        <ul>
+          <li>
+            <article>
+              <h3><a href="/news/123">【重要】○○のお知らせ</a></h3>
+              <p><time datetime="2026-02-17">2026/02/17</time></p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="news" aria-labelledby="news-title">
+      <div class="container">
+        <h2 id="news-title">新着</h2>
+        <ul>
+          <li><a href="/news/124"><time datetime="2026-02-16">2/16</time> ○○募集</a></li>
+          <li><a href="/news/125"><time datetime="2026-02-15">2/15</time> ○○更新</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="フッターメニュー">
+        <ul>
+          <li><a href="/about/">市役所案内</a></li>
+          <li><a href="/accessibility/">アクセシビリティ</a></li>
+          <li><a href="/privacy/">プライバシー</a></li>
+        </ul>
+      </nav>
+      <small>&copy; Kyoto City (Redesign practice)</small>
+    </div>
+  </footer>
+</body>
+</html>

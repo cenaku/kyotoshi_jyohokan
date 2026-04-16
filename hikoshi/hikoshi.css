@@ -1,0 +1,395 @@
+/* =============================================
+   hikoshi.css — 「引越した」内ページ専用スタイル
+   style2.css を継承し、このページ固有の要素のみ定義
+   ※ 8ptグリッドシステム準拠
+   ============================================= */
+
+/* パンくず
+   ============================================= */
+.breadcrumb {
+  margin: 24px 0 0;         /* 8×3 ✓ */
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 24px;        /* 8×3 ✓ */
+  color: var(--gray-500, #888);
+}
+
+.breadcrumb ol {
+  list-style: none;
+  display: flex;
+  gap: 8px;                 /* 8×1 ✓ */
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumb li + li::before {
+  content: "›";
+  margin-right: 8px;        /* 8×1 ✓ */
+  color: var(--gray-400, #aaa);
+}
+
+.breadcrumb a {
+  color: var(--kyoto, #9d5b8b);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+
+/* ページヘッダー
+   ============================================= */
+.page-header {
+  margin: 32px 0 40px;      /* 8×4, 8×5 ✓ */
+}
+
+.page-title {
+  font-size: 32px;          /* 8×4 ✓ */
+  line-height: 40px;        /* 8×5 ✓ */
+  font-weight: 700;
+  color: var(--gray-900, #1a1a1a);
+  margin-bottom: 8px;       /* 8×1 ✓ */
+}
+
+.page-lead {
+  font-size: 16px;          /* 8×2 ✓ */
+  line-height: 24px;        /* 8×3 ✓ */
+  color: var(--gray-600, #555);
+}
+
+
+/* 手続きグリッド
+   ============================================= */
+.procedures-section {
+  margin-bottom: 48px;      /* 8×6 ✓ */
+}
+
+.procedure-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;         /* 8×2 ✓ */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;                /* 8×2 ✓ */
+}
+
+/* フリップカード */
+.procedure-card {
+  perspective: 1000px;
+  height: 168px;            /* 8×21 ✓ */
+  cursor: pointer;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .45s ease;
+}
+
+.procedure-card.is-flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 8px;       /* 8×1 ✓ */
+  padding: 16px;            /* 8×2 ✓ */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;                 /* 8×1 ✓ */
+}
+
+.card-front {
+  background: var(--white, #fffff6);
+  border: 1px solid #e0ddd6;
+}
+
+.card-back {
+  background: var(--kyoto, #9448a0);
+  transform: rotateY(180deg);
+  justify-content: space-between;
+}
+
+.procedure-title {
+  font-size: 16px;          /* 8×2 ✓ */
+  line-height: 24px;        /* 8×3 ✓ */
+  font-weight: 700;
+  color: var(--gray-900, #1a1a1a);
+  margin: 0;
+}
+
+.procedure-note {
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 16px;        /* 8×2 ✓ */
+  color: var(--gray-500, #888);
+  margin: 0;
+  flex: 1;
+}
+
+/* 裏面 */
+.card-back-info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  font-size: 12px;
+  line-height: 16px;        /* 8×2 ✓ */
+}
+
+.card-back-info dt {
+  color: rgba(255,255,255,.6);
+  white-space: nowrap;
+}
+
+.card-back-info dd {
+  color: rgba(255,255,255,.95);
+  font-weight: 600;
+}
+
+.card-apply-btn {
+  display: block;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 24px;        /* 8×3 ✓ */
+  font-weight: 700;
+  text-align: center;
+  padding: 8px;             /* 8×1 ✓ */
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background .15s;
+}
+
+.card-apply-btn:hover {
+  background: rgba(255,255,255,.25);
+}
+
+.procedures-note {
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 16px;        /* 8×2 ✓ */
+  color: var(--gray-400, #aaa);
+}
+
+.procedures-note a {
+  color: var(--kyoto, #9d5b8b);
+}
+
+
+/* バッジ
+   ============================================= */
+.badge {
+  display: inline-block;
+  font-size: 11px;          /* 4の倍数許容 */
+  line-height: 16px;        /* 8×2 ✓ */
+  font-weight: 700;
+  letter-spacing: .06em;
+  padding: 0 8px;           /* height=16px、padding-inline=8 ✓ */
+  height: 16px;             /* 8×2 ✓ */
+  border-radius: 4px;       /* 4の倍数 ✓ */
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+.badge--required {
+  background: #fde8e8;
+  color: #9b2222;
+}
+
+.badge--optional {
+  background: #e8f0fd;
+  color: #1a3a7a;
+}
+
+.badge--external {
+  background: #e8f5ee;
+  color: #174d2a;
+}
+
+
+/* 絞り込みボタン
+   ============================================= */
+.filter-section {
+  margin-bottom: 48px;      /* 8×6 ✓ */
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;                 /* 8×1 ✓ */
+  flex-wrap: wrap;
+  margin-top: 8px;          /* 8×1 ✓ */
+}
+
+.filter-btn {
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 24px;        /* 8×3 ✓ */
+  padding: 8px 16px;        /* 8×1, 8×2 ✓ */
+  height: 40px;             /* 8×5 ✓ */
+  border: 1px solid #d0ccc4;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--gray-700, #444);
+  cursor: pointer;
+  transition: background .15s, border-color .15s, color .15s;
+  display: flex;
+  align-items: center;
+}
+
+.filter-btn:hover {
+  border-color: var(--kyoto, #9d5b8b);
+  color: var(--kyoto, #9d5b8b);
+}
+
+.filter-btn--active {
+  background: var(--kyoto, #9d5b8b);
+  border-color: var(--kyoto, #9d5b8b);
+  color: #fff;
+}
+
+
+/* 関連ライフイベント
+   ============================================= */
+.related-section {
+  margin-bottom: 64px;      /* 8×8 ✓ */
+}
+
+.related-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;                /* 8×2 ✓ */
+}
+
+.related-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;                 /* 8×1 ✓ */
+  padding: 16px 24px;       /* 8×2, 8×3 ✓ */
+  background: #fff;
+  border: 1px solid #e0ddd6;
+  border-radius: 8px;       /* 8×1 ✓ */
+  text-decoration: none;
+  transition: box-shadow .15s, transform .15s;
+}
+
+.related-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.07); /* 4の倍数 ✓ */
+  transform: translateY(-2px);
+}
+
+.related-title {
+  font-size: 16px;          /* 8×2 ✓ */
+  line-height: 24px;        /* 8×3 ✓ */
+  font-weight: 700;
+  color: var(--gray-900, #1a1a1a);
+}
+
+.related-sub {
+  font-size: 13px;          /* 4の倍数許容 */
+  line-height: 16px;        /* 8×2 ✓ */
+  color: var(--gray-500, #888);
+}
+
+
+/* レスポンシブ
+   ============================================= */
+@media (max-width: 768px) {
+  .procedure-grid,
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .procedure-grid,
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ============================================================
+   Swiper — 関連ライフイベント
+   PC(>768px): グリッドレイアウトを維持
+   SP(≤768px): Swiperスライダーとして動作
+   ============================================================ */
+
+/* PC: Swiperのラッパーをグリッドとして上書き */
+@media (min-width: 769px) {
+  .related-swiper {
+    overflow: visible;
+  }
+
+  /* swiper-wrapper をグリッドに戻す */
+  .related-swiper .swiper-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;              /* 8×2 ✓ */
+    transform: none !important;
+    width: 100% !important;
+  }
+
+  /* swiper-slide をグリッドアイテムとして戻す */
+  .related-swiper .swiper-slide {
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  /* ページネーションはPC非表示 */
+  .related-swiper-pagination {
+    display: none;
+  }
+}
+
+/* SP: Swiper標準動作 + スタイル調整 */
+@media (max-width: 768px) {
+  .related-swiper {
+    overflow: hidden;
+    /* 左端をcontainerに合わせつつ、右に peek させる */
+    margin-right: -24px;    /* gutterと合わせて右端を見せる */
+  }
+
+  .related-swiper .swiper-wrapper {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .related-swiper .swiper-slide {
+    height: auto;
+  }
+
+  /* スライド内のカードを高さ100%に */
+  .related-swiper .swiper-slide .related-card {
+    height: 100%;
+  }
+
+  /* ページネーション */
+  .related-swiper-pagination {
+    position: relative;
+    margin-top: 16px;       /* 8×2 ✓ */
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;               /* 8×1 ✓ */
+  }
+
+  .related-swiper-pagination .swiper-pagination-bullet {
+    width: 8px;             /* 8×1 ✓ */
+    height: 8px;            /* 8×1 ✓ */
+    background: var(--gray-400);
+    opacity: 1;
+    border-radius: 4px;     /* 4の倍数 ✓ */
+    transition: width .2s, background .2s;
+  }
+
+  .related-swiper-pagination .swiper-pagination-bullet-active {
+    width: 24px;            /* 8×3 ✓ */
+    background: var(--kyoto);
+  }
+}

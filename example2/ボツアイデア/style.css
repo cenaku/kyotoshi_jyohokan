@@ -1,0 +1,193 @@
+/* ========== Base ========== */
+:root{
+  --bg: #f8f9fb;
+  --text: #1f2328;
+  --muted: #5b6472;
+  --line: #e6e8ee;
+
+  /* 京都紫（上品に） */
+  --brand: #5b3f8c;
+  --brand-weak: rgba(91, 63, 140, 0.12);
+
+  --max: 960px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body{
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* 背景の“にじみ”（エストニアっぽい空気） */
+body::before{
+  content:"";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 78% 12%, var(--brand-weak), transparent 42%),
+    radial-gradient(circle at 18% 30%, rgba(120,170,255,0.10), transparent 45%);
+  z-index: -1;
+}
+
+/* ========== Layout ========== */
+.container{
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+main{
+  padding: 28px 0 60px;
+}
+
+/* ========== Typography ========== */
+h1, h2, h3{ line-height: 1.25; margin: 0 0 12px; }
+h1{ font-size: 28px; letter-spacing: 0.01em; }
+h2{ font-size: 20px; margin-top: 28px; }
+h3{ font-size: 16px; }
+
+p{ margin: 0 0 12px; color: var(--muted); }
+
+/* ========== Links / Lists ========== */
+a{
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover{ text-decoration: underline; }
+
+ul{ margin: 0; padding-left: 1.2rem; }
+
+/* ========== Skip link ========== */
+.skip-link{
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+.skip-link:focus{
+  left: 10px;
+  outline: 3px solid rgba(91,63,140,0.25);
+}
+
+/* ========== Header ========== */
+.site-header{
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(6px);
+}
+
+.site-header .container{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 20px;
+}
+
+.site-brand{
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.global-nav ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.site-search{
+  margin: center;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.site-search input{
+  width: 260px;
+  max-width: 38vw;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.site-search button{
+  padding: 10px 12px;
+  border: 1px solid var(--brand);
+  background: var(--brand);
+  color: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* ========== Sections ========== */
+.hero{
+  padding: 24px 0 8px;
+}
+
+.quick-actions .card-grid{
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.card{
+  display: block;
+  padding: 14px 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255,255,255,0.75);
+}
+.card:hover{
+  text-decoration: none;
+  border-color: rgba(91,63,140,0.35);
+}
+
+/* ========== Footer ========== */
+.site-footer{
+  border-top: 1px solid var(--line);
+  padding: 24px 0 40px;
+}
+
+.site-footer ul{
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  display: flex;
+  gap: 16px;
+}
+
+small{ color: var(--muted); }
+
+/* ========== Responsive ========== */
+@media (max-width: 720px){
+  .site-header .container{
+    flex-wrap: wrap;
+  }
+  .site-search{
+    width: 100%;
+    margin-left: 0;
+  }
+  .site-search input{
+    flex: 1;
+    width: auto;
+    max-width: none;
+  }
+  .quick-actions .card-grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

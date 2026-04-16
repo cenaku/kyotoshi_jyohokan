@@ -1,0 +1,104 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.wf{background:#f7f5f0;padding:16px;border-radius:8px}
+.block{background:#e8e4dc;border:1px dashed #bbb;border-radius:4px;padding:10px 14px;margin-bottom:8px}
+.block-white{background:#fff;border:1px dashed #bbb;border-radius:4px;padding:10px 14px;margin-bottom:8px}
+.label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#888;margin-bottom:4px}
+.title{font-size:13px;font-weight:500;color:#333}
+.sub{font-size:11px;color:#888;margin-top:2px}
+.row{display:flex;gap:8px}
+.col{flex:1}
+.badge{display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;letter-spacing:.08em;text-transform:uppercase}
+.badge-must{background:#fde8e8;color:#a33}
+.badge-opt{background:#e8f0fd;color:#336}
+.badge-ext{background:#e8f5ee;color:#163}
+.divider{border:none;border-top:1px dashed #ccc;margin:8px 0}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:8px}
+.card-item{background:#fff;border:1px dashed #bbb;border-radius:4px;padding:8px 10px}
+.arrow{font-size:10px;color:#3D8080;font-weight:700;margin-top:4px}
+.breadcrumb{font-size:10px;color:#888;margin-bottom:6px}
+.section-eyebrow{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3D8080;margin-bottom:4px}
+</style>
+<div class="wf">
+
+  <div class="block">
+    <div class="label">header（index.htmlと共通）</div>
+    <div class="title">京都市情報館 ロゴ　／　防災ボタン　／　検索　／　Languages</div>
+    <div class="sub">グローバルナビ：手続き・くらし　お知らせ　観光</div>
+  </div>
+
+  <div class="block-white">
+    <div class="breadcrumb">トップ &rsaquo; 引越した</div>
+    <div style="font-size:18px;font-weight:500;color:#333;margin-bottom:4px">引越した</div>
+    <div class="sub">住民票の手続きから、ごみ・水道・保険まで。必要なことをまとめました。</div>
+  </div>
+
+  <div class="block-white">
+    <div class="section-eyebrow">必要な手続き</div>
+    <div class="card-grid">
+      <div class="card-item">
+        <span class="badge badge-must">必須</span>
+        <div class="title" style="margin-top:4px">住民票・転入届</div>
+        <div class="sub">引越し後14日以内</div>
+        <div class="arrow">手続きへ →</div>
+      </div>
+      <div class="card-item">
+        <span class="badge badge-must">必須</span>
+        <div class="title" style="margin-top:4px">国民健康保険</div>
+        <div class="sub">前の保険を確認</div>
+        <div class="arrow">手続きへ →</div>
+      </div>
+      <div class="card-item">
+        <span class="badge badge-opt">任意</span>
+        <div class="title" style="margin-top:4px">ごみの出し方</div>
+        <div class="sub">地区によって曜日が異なる</div>
+        <div class="arrow">確認する →</div>
+      </div>
+      <div class="card-item">
+        <span class="badge badge-ext">外部</span>
+        <div class="title" style="margin-top:4px">水道の開栓</div>
+        <div class="sub">京都市上下水道局</div>
+        <div class="arrow">申込む →</div>
+      </div>
+      <div class="card-item">
+        <span class="badge badge-opt">任意</span>
+        <div class="title" style="margin-top:4px">マイナンバー</div>
+        <div class="sub">住所変更が必要な場合</div>
+        <div class="arrow">手続きへ →</div>
+      </div>
+      <div class="card-item">
+        <span class="badge badge-opt">任意</span>
+        <div class="title" style="margin-top:4px">子どもの転校</div>
+        <div class="sub">学齢期のお子さんがいる場合</div>
+        <div class="arrow">案内を見る →</div>
+      </div>
+    </div>
+    <div class="sub" style="font-size:10px;color:#aaa">※ 詳しいステップはGraffer（京都市くらしの手続きガイド）にて案内</div>
+  </div>
+
+  <div class="block-white">
+    <div class="section-eyebrow">状況で絞り込む（任意）</div>
+    <div class="row" style="margin-top:4px">
+      <div class="block" style="flex:1;margin-bottom:0;text-align:center"><div class="title">一人で引越し</div></div>
+      <div class="block" style="flex:1;margin-bottom:0;text-align:center"><div class="title">家族と引越し</div></div>
+      <div class="block" style="flex:1;margin-bottom:0;text-align:center"><div class="title">外国籍の方</div></div>
+    </div>
+  </div>
+
+  <div class="block-white">
+    <div class="section-eyebrow">関連するライフイベント</div>
+    <div class="row" style="margin-top:4px">
+      <div class="card-item col"><div class="title">結婚した</div><div class="sub">戸籍・保険</div></div>
+      <div class="card-item col"><div class="title">子どもが生まれた</div><div class="sub">出生届・児童手当</div></div>
+      <div class="card-item col"><div class="title">就職した</div><div class="sub">税金・保険</div></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="label">footer（index.htmlと共通）</div>
+    <div class="sub">コピーライト・リンク群</div>
+  </div>
+
+</div>

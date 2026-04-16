@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京都市情報館</title>
+    
+    <!-- M PLUS 2 フォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+     <link rel="stylesheet" href="style.css">
+
+        <style>
+        :root {
+            --main-color: #772F6D;
+            --main-light: #9b4e87;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        /* ... 全てのスタイル */
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        /* M PLUS 2 フォント適用 */
+        body { 
+            font-family: 'M PLUS 2', -apple-system, BlinkMacSystemFont, sans-serif; 
+            font-weight: 400; /* ベースはRegular */
+        }
+        
+        /* ヘッダー */
+        header { background: linear-gradient(135deg, #8e44ad 0%, #9b59b6 100%); padding: 1rem 0; }
+        .nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 2rem; color: white; }
+        .logo { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-size: 1.8rem; font-weight: 700; /* Bold */
+        }
+        .nav-list { display: flex; list-style: none; gap: 2rem; }
+        .nav-list a { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-weight: 500; /* Medium */
+            color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; 
+        }
+        .nav-list a:hover { background: rgba(255,255,255,0.2); }
+        .search { 
+            background: rgba(255,255,255,0.95); 
+            padding: 0.75rem 1rem; border-radius: 25px; 
+            display: flex; align-items: center; gap: 0.5rem; 
+            backdrop-filter: blur(10px);
+        }
+        .search input { 
+            border: none; outline: none; 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-weight: 400;
+        }
+        
+        /* ヒーロー */
+        .hero { 
+            background: linear-gradient(rgba(142,68,173,0.92), rgba(155,89,182,0.92)), 
+                        url('data:image/svg+xml;base64,...') center/cover;
+            padding: 5rem 2rem; min-height: 70vh; display: flex; flex-direction: column; 
+            align-items: center; text-align: center; color: white; 
+        }
+        .hero h1 { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-size: 3rem; font-weight: 700; margin-bottom: 1.5rem; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero p { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-size: 1.3rem; font-weight: 400; 
+            max-width: 700px; margin-bottom: 4rem; line-height: 1.6;
+        }
+        
+        /* アイコングリッド */
+        .icon-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 2rem; max-width: 1200px; width: 100%; 
+        }
+        .icon-card { 
+            background: rgba(255,255,255,0.97); 
+            border-radius: 20px; padding: 2rem 1.5rem; text-align: center; 
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15); 
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.2);
+        }
+        .icon-card:hover { 
+            transform: translateY(-12px) scale(1.02); 
+            box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+        }
+        .icon { font-size: 3.5rem; margin-bottom: 1rem; display: block; }
+        .icon-card h3 { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-size: 1.2rem; font-weight: 600; /* SemiBold */
+            margin-bottom: 0.75rem; color: #3a3a3a; 
+        }
+        .icon-card p { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-size: 0.95rem; font-weight: 400; color: #666; 
+        }
+        
+        /* フッター */
+        footer { 
+            background: linear-gradient(135deg, #f8f7fa 0%, #e8e6f0 100%); 
+            padding: 4rem 2rem 2rem; text-align: center; 
+        }
+        .related h3 { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-weight: 600; margin-bottom: 1.5rem; 
+        }
+        .related a { 
+            font-family: 'M PLUS 2', sans-serif; 
+            font-weight: 500; color: #8e44ad; 
+            text-decoration: none; font-size: 1.1rem;
+        }
+        
+        /* レスポンシブ */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+            .icon-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+            .nav-list { gap: 1rem; }
+        }
+        @media (max-width: 480px) {
+            .icon-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <nav class="nav">
+            <div class="logo">京都市情報館</div>
+            <ul class="nav-list">
+                <li><a href="#life">暮らしの手続き</a></li>
+                <li><a href="#safety">防災・安全</a></li>
+                <li><a href="#kids">子育て・教育</a></li>
+                <li><a href="#health">健康・福祉</a></li>
+                <li><a href="#waste">ごみ・環境</a></li>
+                <li><a href="#tax">税金・お金</a></li>
+            </ul>
+            <div class="search">
+                <span>🔍</span>
+                <input type="search" placeholder="市区町村・手続き名を入力">
+            </div>
+        </nav>
+    </header>
+    
+    <!-- ヒーロー + アイコン -->
+    <section class="hero">
+        <h1>京都市民の皆さまへ</h1>
+        <p>毎日の暮らしを支える手続きから、いざというときの備えまで。<br>必要な情報がすぐに見つかります。</p>
+        
+        <div class="icon-grid">
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/home-move_1.svg">
+                <h3>引っ越し・住民登録</h3>
+                <p>住所変更・転入届</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/trash-outline_1.svg">
+                <h3>ごみ・環境</h3>
+                <p>分別・収集日程</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/money-collect_2.svg">
+                <h3>税金</h3>
+                <p>納税・減免申請</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/baby-carriage_4.svg">
+                <h3>子育て・教育</h3>
+                <p>保育園・学校情報</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/stethoscope_6.svg">
+                <h3>健康・医療</h3>
+                <p>病院・予防接種</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/wheelchair_7.svg">
+                <h3>高齢・福祉</h3>
+                <p>介護・年金相談</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/alert_10.svg">
+                <h3>防災・安全</h3>
+                <p>ハザードマップ・避難所</p>
+            </div>
+            <div class="icon-card">
+                <img class="icon"src="../assets/icons/business-outline_1.svg
+                ">
+                <h3>事業者向け</h3>
+                <p>許認可・補助金</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="related">
+            <h3>関連サイト</h3>
+            <a href="https://ja.kyoto.travel" target="_blank">京都観光Navi →</a>
+        </div>
+    </footer>
+</body>
+</html>
