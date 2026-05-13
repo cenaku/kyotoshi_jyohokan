@@ -4,85 +4,84 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>引越した — 京都市情報館</title>
-  <link rel="stylesheet" href="../style2.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;900&family=BIZ+UDGothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style2.css?v=6">
   <link rel="stylesheet" href="hikoshi.css">
 </head>
 <body>
 
-  <!-- ヘッダー -->
-  <header class="site-header">
-    <div class="header-top">
-      <div class="container header-top-inner">
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="header-top">
+    <div class="container header-top-inner">
 
-        <a class="site-brand" href="/" aria-label="京都市情報館トップページ">
-          <img src="../assets/icons/logo01.png" width="32" height="32" alt="">
-          <span class="brand-text">
-            <span class="brand-ja">京都市情報館</span>
-            <span class="brand-en">— Kyoto City Portal</span>
-          </span>
-        </a>
+      <a class="site-brand" href="/" aria-label="京都市情報館トップページ">
+        <img src="../assets/icons/logo01.png" width="32" height="32" alt="">
+        <span class="brand-text">
+          <span class="brand-ja">京都市情報館</span>
+          <span class="brand-en">— Kyoto City Portal</span>
+        </span>
+      </a>
 
-        <a href="/emergency/" class="emergency-inline">
-          <span>⚠</span>
-          防災・緊急情報
-        </a>
+      <a href="/emergency/" class="emergency-inline">
+        <span>⚠</span>
+        防災・緊急情報
+      </a>
 
-        <form class="site-search" role="search" action="/search/" method="get">
-          <label class="visually-hidden" for="q">サイト内検索</label>
-          <input id="q" name="q" type="search"
-            placeholder="手続き・くらしなど、何でも検索"
-            autocomplete="off">
-          <button type="submit">
-            <svg width="18" height="18" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor"
-              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"/>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-            </svg>
-            <span>検索</span>
-          </button>
-        </form>
+      <form class="site-search" role="search" action="/search/" method="get">
+        <label class="visually-hidden" for="q">サイト内検索</label>
+        <input id="q" name="q" type="search"
+          placeholder="手続きなど、何でも検索"
+          autocomplete="off">
+        <button type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <span>検索</span>
+        </button>
+      </form>
 
-        <a href="/languages/" class="lang-inline">Languages</a>
+      <a href="/mypage/login/" class="myna-login-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="2"/>
+          <circle cx="8" cy="12" r="2"/>
+          <path d="M14 9h4M14 12h4M14 15h2"/>
+        </svg>
+        <span class="myna-full">マイナポータル</span>
+        <span class="myna-short">ログイン</span>
+      </a>
 
-      </div>
+      <a href="/languages/" class="lang-inline">Languages</a>
     </div>
+  </div>
 
-    <nav class="global-nav" aria-label="主要メニュー">
-      <div class="container">
-        <ul class="global-nav-list">
-          <li><a href="/services/">手続き・くらし</a></li>
-          <li><a href="/news/">お知らせ</a></li>
-          <li><a href="https://ja.kyoto.travel/" rel="noopener noreferrer">観光</a></li>
-        </ul>
-      </div>
-    </nav>
-  </header>
-
-  <!-- メインコンテンツ -->
-  <main>
+  <nav class="global-nav" aria-label="主要メニュー">
     <div class="container">
+      <ul class="global-nav-list">
+        <li><a href="/mypage/login/" class="nav-myna">マイナポータル</a></li>
+        <li class="nav-lang"><a href="/languages/">Languages</a></li>
+      </ul>
+    </div>
+  </nav>
 
-      <!-- パンくず -->
-      <nav class="breadcrumb" aria-label="パンくずリスト">
-        <ol>
-          <li><a href="/">トップ</a></li>
-          <li>引越した</li>
-        </ol>
-      </nav>
-
+</header>
       <!-- ページヘッダー -->
+       <main>
+  <div class="container">
       <section class="page-header">
         <h1 class="page-title">引越した</h1>
         <p class="page-lead">住民票の手続きから、ごみ・水道・保険まで。必要なことをまとめました。</p>
       </section>
 
-      <!-- 必要な手続き -->
       <section class="procedures-section">
-        <p class="section-eyebrow">必要な手続き</p>
         <ul class="procedure-grid" role="list">
 
-          <li class="procedure-card">
+          <li class="procedure-card" data-filter="all single family outside">
             <div class="card-inner">
               <div class="card-front">
                 <span class="badge badge--required">必須</span>
@@ -90,37 +89,41 @@
                 <p class="procedure-note">引越し後14日以内</p>
               </div>
               <div class="card-back">
-                <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>本人確認書類・印鑑</dd>
-                  <dt>期限</dt>
-                  <dd>引越し後14日以内</dd>
-                </dl>
-                <a href="/apply/juminhy/" class="card-apply-btn">オンライン申請 →</a>
-              </div>
+  <dl class="card-back-info">
+    <dt>期限</dt>
+    <dd>転入後14日以内</dd>
+    <dt>窓口</dt>
+    <dd>新住所の区役所・支所</dd>
+    <dt>必要なもの</dt>
+    <dd>印鑑・本人確認書類・転出証明書 ※市内転居は不要</dd>
+  </dl>
+  <a href="/apply/juminhy/" class="card-apply-btn">オンライン申請 →</a>
+</div>
             </div>
           </li>
 
-          <li class="procedure-card">
+          <li class="procedure-card" data-filter="all single family outside">
             <div class="card-inner">
               <div class="card-front">
                 <span class="badge badge--required">必須</span>
                 <h2 class="procedure-title">国民健康保険</h2>
                 <p class="procedure-note">転入後14日以内</p>
               </div>
-              <div class="card-back">
-                <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>マイナンバーカード</dd>
-                  <dt>期限</dt>
-                  <dd>転入後14日以内</dd>
-                </dl>
-                <a href="/apply/kokuho/" class="card-apply-btn">オンライン申請 →</a>
-              </div>
+                <div class="card-back">
+      <dl class="card-back-info">
+        <dt>期限</dt>
+        <dd>転入後14日以内</dd>
+        <dt>窓口</dt>
+        <dd>転入先の区役所・支所</dd>
+        <dt>必要なもの</dt>
+        <dd>マイナンバーカード・本人確認書類</dd>
+      </dl>
+      <a href="/apply/kokuho/" class="card-apply-btn">オンライン申請 →</a>
+    </div>
             </div>
           </li>
 
-          <li class="procedure-card">
+          <li class="procedure-card" data-filter="all single family outside">
             <div class="card-inner">
               <div class="card-front">
                 <span class="badge badge--optional">任意</span>
@@ -129,17 +132,17 @@
               </div>
               <div class="card-back">
                 <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>なし</dd>
-                  <dt>確認方法</dt>
-                  <dd>郵便番号で検索</dd>
+                  <dt>注意</dt>
+                  <dd>有料指定袋が必要（スーパー等で購入）</dd>
+                  <dt>収集日</dt>
+                  <dd>地区によって異なる</dd>
                 </dl>
                 <a href="/services/garbage/" class="card-apply-btn">地区を確認する →</a>
               </div>
             </div>
           </li>
 
-          <li class="procedure-card">
+          <li class="procedure-card" data-filter="all single family outside">
             <div class="card-inner">
               <div class="card-front">
                 <span class="badge badge--required">必須</span>
@@ -148,67 +151,58 @@
               </div>
               <div class="card-back">
                 <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>引越し先の住所</dd>
                   <dt>期限</dt>
                   <dd>入居日の前日まで</dd>
+                  <dt>電話</dt>
+                  <dd><a href="tel:0756727770" style="color:white">075-672-7770</a><br>年中無休 8:30〜21:00</dd>
                 </dl>
                 <a href="/apply/suido/" class="card-apply-btn">オンライン申請 →</a>
               </div>
             </div>
           </li>
 
-          <li class="procedure-card">
-            <div class="card-inner">
-              <div class="card-front">
-                <span class="badge badge--optional">任意</span>
-                <h2 class="procedure-title">マイナンバーカード</h2>
-                <p class="procedure-note">住所変更が必要な場合</p>
-              </div>
-              <div class="card-back">
-                <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>カード・本人確認書類</dd>
-                  <dt>期限</dt>
-                  <dd>転入後すみやかに</dd>
-                </dl>
-                <a href="/apply/mynumber/" class="card-apply-btn">オンライン申請 →</a>
-              </div>
-            </div>
-          </li>
+          <li class="procedure-card" data-filter="all">
+  <div class="card-inner">
+    <div class="card-front">
+      <span class="badge badge--optional">任意</span>
+      <h2 class="procedure-title">外国籍の方の住所変更</h2>
+      <p class="procedure-note">住み始めた日から14日以内</p>
+    </div>
+    <div class="card-back">
+      <dl class="card-back-info">
+        <dt>期限</dt>
+        <dd>住み始めた日から14日以内</dd>
+        <dt>窓口</dt>
+        <dd>新住所の区役所・支所</dd>
+        <dt>必要なもの</dt>
+        <dd>在留カードまたは特別永住者証明書・転出証明書</dd>
+      </dl>
+      <a href="/apply/foreign/" class="card-apply-btn">オンライン申請 →</a>
+    </div>
+  </div>
+</li>
 
-          <li class="procedure-card">
-            <div class="card-inner">
-              <div class="card-front">
-                <span class="badge badge--optional">任意</span>
-                <h2 class="procedure-title">子どもの転校</h2>
-                <p class="procedure-note">学齢期のお子さんがいる場合</p>
-              </div>
-              <div class="card-back">
-                <dl class="card-back-info">
-                  <dt>必要なもの</dt>
-                  <dd>在学証明書</dd>
-                  <dt>期限</dt>
-                  <dd>転入届後すみやかに</dd>
-                </dl>
-                <a href="/apply/school/" class="card-apply-btn">オンライン申請 →</a>
-              </div>
-            </div>
-          </li>
-
+          <li class="procedure-card" data-filter="all family">
+  <div class="card-inner">
+    <div class="card-front">
+      <span class="badge badge--optional">任意</span>
+      <h2 class="procedure-title">子どもの転校</h2>
+      <p class="procedure-note">学齢期のお子さんがいる場合</p>
+    </div>
+    <div class="card-back">
+      <dl class="card-back-info">
+        <dt>窓口</dt>
+        <dd>新住所の区役所・支所</dd>
+        <dt>必要なもの</dt>
+        <dd>転入学通知書（窓口でもらえる）</dd>
+      </dl>
+      <a href="/apply/school/" class="card-apply-btn">詳しく見る →</a>
+    </div>
+  </div>
+</li>
         </ul>
       </section>
 
-      <!-- 状況で絞り込む -->
-      <section class="filter-section">
-        <p class="section-eyebrow">状況で絞り込む</p>
-        <div class="filter-buttons">
-          <button class="filter-btn filter-btn--active" data-filter="all">すべて</button>
-          <button class="filter-btn" data-filter="single">一人で引越し</button>
-          <button class="filter-btn" data-filter="family">家族と引越し</button>
-          <button class="filter-btn" data-filter="foreign">外国籍の方</button>
-        </div>
-      </section>
 
       <!-- 関連ライフイベント -->
       <section class="related-section">
@@ -267,13 +261,121 @@
   </footer>
 
   <script>
-    document.querySelectorAll('.procedure-card').forEach(card => {
+    /* ── フリップ ── */
+    const cards = Array.from(document.querySelectorAll('.procedure-card'));
+
+    cards.forEach(card => {
       card.addEventListener('click', e => {
-        // 申請ボタンのクリックはフリップさせない
-        if (e.target.closest('.card-apply-btn')) return;
+        if (e.target.closest('.card-apply-btn') || e.target.closest('.card-done-btn')) return;
         card.classList.toggle('is-flipped');
       });
     });
+
+    /* ── 進捗バー（フィルターを内包） ── */
+    const grid = document.querySelector('.procedure-grid');
+    const total = cards.length;
+
+    /* 絞り込みセクション（進捗より上） */
+    const filterSection = document.createElement('div');
+    filterSection.className = 'filter-section';
+    filterSection.innerHTML = `
+      <p class="section-eyebrow">状況で絞り込む</p>
+      <div class="filter-buttons">
+        <button class="filter-btn filter-btn--active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="single">一人で引越し</button>
+        <button class="filter-btn" data-filter="family">家族と引越し</button>
+        <button class="filter-btn" data-filter="outside">市外へ引越し</button>
+      </div>`;
+
+    const progressWrap = document.createElement('div');
+    progressWrap.className = 'progress-wrap';
+    progressWrap.innerHTML = `
+      <div class="progress-head">
+        <span class="progress-title">手続きの進捗</span>
+        <span class="progress-num"><strong id="done-count">0</strong> / <span id="total-count">${total}</span> 完了</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>`;
+
+    const headerRow = document.createElement('div');
+    headerRow.className = 'procedures-header';
+    headerRow.appendChild(filterSection);
+    headerRow.appendChild(progressWrap);
+    grid.before(headerRow);
+
+    /* ── フィルター ── */
+    filterSection.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterSection.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('filter-btn--active'));
+        btn.classList.add('filter-btn--active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const filters = card.dataset.filter ? card.dataset.filter.split(' ') : [];
+          card.style.display = (filter === 'all' || filters.includes(filter)) ? '' : 'none';
+        });
+        updateProgress();
+      });
+    });
+
+    const allDoneBanner = document.createElement('div');
+    allDoneBanner.className = 'all-done-banner';
+    allDoneBanner.textContent = '✓ すべての手続きを確認しました！';
+    grid.after(allDoneBanner);
+
+    /* 各カードに完了オーバーレイ＋完了ボタンを注入 */
+    cards.forEach(card => {
+      const overlay = document.createElement('div');
+      overlay.className = 'card-done-overlay';
+      overlay.innerHTML = '<span class="card-done-check">✓</span>';
+      card.querySelector('.card-front').appendChild(overlay);
+
+      const btn = document.createElement('button');
+      btn.className = 'card-done-btn';
+      btn.textContent = '✓ 完了にする';
+      card.querySelector('.card-back').appendChild(btn);
+
+      btn.addEventListener('click', () => {
+        card.classList.toggle('is-done');
+        btn.textContent = card.classList.contains('is-done') ? '✓ 完了済み' : '✓ 完了にする';
+        if (card.classList.contains('is-done')) {
+          setTimeout(() => card.classList.remove('is-flipped'), 320);
+        }
+        updateProgress();
+      });
+    });
+
+    function updateProgress() {
+      const visibleCards = cards.filter(c => c.style.display !== 'none');
+      const visibleTotal = visibleCards.length;
+      const doneCount = visibleCards.filter(c => c.classList.contains('is-done')).length;
+      document.getElementById('done-count').textContent = doneCount;
+      document.getElementById('total-count').textContent = visibleTotal;
+      document.getElementById('progress-fill').style.width = (visibleTotal ? doneCount / visibleTotal * 100 : 0) + '%';
+      if (doneCount === visibleTotal) {
+        allDoneBanner.classList.add('is-shown');
+
+      } else {
+        allDoneBanner.classList.remove('is-shown');
+      }
+    }
+
+    /* ── スクロールアニメーション ── */
+    cards.forEach((card, i) => {
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(20px)';
+      card.style.transition = `opacity .45s ease ${i * 0.07}s, transform .45s ease ${i * 0.07}s`;
+    });
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(card => io.observe(card));
+
   </script>
 </body>
 </html>

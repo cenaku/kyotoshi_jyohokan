@@ -67,16 +67,17 @@
 .procedure-grid {
   list-style: none;
   padding: 0;
-  margin: 0 0 16px;         /* 8×2 ✓ */
+  margin: 0 auto 16px;
+  max-width: 720px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;                /* 8×2 ✓ */
+  gap: 16px;
 }
 
 /* フリップカード */
 .procedure-card {
   perspective: 1000px;
-  height: 168px;            /* 8×21 ✓ */
+  height: 216px;            /* 8×27 — 完了ボタン追加分を考慮 */
   cursor: pointer;
 }
 
@@ -98,7 +99,7 @@
   inset: 0;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
-  border-radius: 8px;       /* 8×1 ✓ */
+  border-radius: 16px;      /* 8×2 ✓ */
   padding: 16px;            /* 8×2 ✓ */
   display: flex;
   flex-direction: column;
@@ -392,4 +393,173 @@
     width: 24px;            /* 8×3 ✓ */
     background: var(--kyoto);
   }
+}
+
+
+/* ============================================================
+   かっこいいギミック
+   ============================================================ */
+
+/* 絞り込み＋進捗バー 横並び */
+.procedures-header {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  max-width: 720px;
+  margin: 0 auto 24px;
+}
+
+.procedures-header .filter-section {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+}
+
+.procedures-header .progress-wrap {
+  flex: 1;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .procedures-header {
+    flex-direction: column;
+  }
+  .procedures-header .progress-wrap {
+    width: 100%;
+  }
+}
+
+/* 進捗バー */
+.progress-wrap {
+  margin: 0 auto 24px;
+  max-width: 720px;
+  background: #fff;
+  border: 1px solid #e0ddd6;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.progress-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-700, #444);
+}
+
+.progress-num {
+  font-size: 13px;
+  color: var(--gray-500, #888);
+}
+
+.progress-num strong {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--kyoto, #9448a0);
+  transition: color .3s;
+}
+
+.progress-track {
+  height: 8px;
+  background: #ede9e3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--kyoto, #9448a0) 0%, #c47abf 100%);
+  border-radius: 4px;
+  transition: width .6s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+/* 全完了バナー */
+.all-done-banner {
+  display: none;
+  margin: 0 auto 16px;
+  max-width: 720px;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+  border: 1px solid #86efac;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+  color: #15803d;
+  font-size: 15px;
+  animation: banner-in .5s cubic-bezier(.34, 1.56, .64, 1) forwards;
+}
+
+.all-done-banner.is-shown {
+  display: block;
+}
+
+@keyframes banner-in {
+  from { opacity: 0; transform: scale(.92); }
+  to   { opacity: 1; transform: scale(1);   }
+}
+
+/* 完了オーバーレイ（card-front 上に重なる） */
+.card-done-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(72, 187, 120, .9);
+  border-radius: 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+  z-index: 2;
+}
+
+.procedure-card.is-done .card-done-overlay {
+  opacity: 1;
+}
+
+.card-done-check {
+  font-size: 56px;
+  line-height: 1;
+  color: #fff;
+  animation: check-pop .4s cubic-bezier(.34, 1.56, .64, 1) both;
+}
+
+@keyframes check-pop {
+  from { transform: scale(0) rotate(-30deg); opacity: 0; }
+  to   { transform: scale(1) rotate(0deg);   opacity: 1; }
+}
+
+.procedure-card.is-done .card-front {
+  border-color: #48bb78;
+}
+
+/* 完了ボタン（card-back 下部） */
+.card-done-btn {
+  margin-top: 6px;
+  width: 100%;
+  padding: 6px 0;
+  background: rgba(255,255,255,.12);
+  color: rgba(255,255,255,.75);
+  font-size: 12px;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+
+.card-done-btn:hover {
+  background: rgba(255,255,255,.24);
+  color: #fff;
+}
+
+.procedure-card.is-done .card-done-btn {
+  background: rgba(255,255,255,.28);
+  color: #fff;
 }

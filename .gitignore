@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Archive (作業中の旧素材)
+_archive/
+
+# Photoshop
+*.psd
